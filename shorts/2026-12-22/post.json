@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-22",
+  "videos": [
+    {
+      "id": "KG-001",
+      "slot": "short1",
+      "title": "Why Does Gullu Flap His Ears?",
+      "file": "KG-001.mp4",
+      "cover": "KG-001.jpg",
+      "duration_seconds": 33.7,
+      "bytes": 17241593,
+      "sha256": "7c8d001c6b26bccc77f7a02a449b8a34ba82c9f43596d6e9da35589637fe601d",
+      "caption": "How animals keep cool, for kids 🐘 Why does Gullu flap his big ears?\n\nOn a very hot day, Krishi asks her elephant friend Gullu why he flaps his ears.\nElephants flap their big ears and spray water to cool down, and puppies pant. ☀️💧\nA simple, true animal fact for little learners aged 2 to 5.\n\nHow does your little one stay cool on a hot day? 👇",
+      "hashtags": [
+        "#Krishi",
+        "#AnimalFactsForKids",
+        "#ElephantFacts",
+        "#PreschoolLearning",
+        "#KidsCartoon"
+      ],
+      "first_comment": "Which animal should Krishi learn about next? 🐾",
+      "ai_label": true,
+      "quality_passed": true
+    },
+    {
+      "id": "KG-002",
+      "slot": "short2",
+      "title": "The Puppy's Water Bowl | Moral Story for Kids",
+      "file": "KG-002.mp4",
+      "cover": "KG-002.jpg",
+      "duration_seconds": 54.8,
+      "bytes": 24034738,
+      "sha256": "c597edcfec4d41e81526e09b8cf2b56cad3688046260c38f7eca41f243c18510",
+      "caption": "Moral story for kids: Krishi forgot one little job, and the puppy was thirsty 🐶💧\n\nMama asked Krishi to fill the puppy's water bowl. Then Bip wanted to play!\nWhen Krishi remembered, she stopped playing and filled it right away.\nA gentle story about responsibility for ages 2 to 5.\n\nSave it for story time and share it with a little helper 💛",
+      "hashtags": [
+        "#Krishi",
+        "#MoralStoryForKids",
+        "#StoryTimeForKids",
+        "#ResponsibilityForKids",
+        "#ToddlerLearning"
+      ],
+      "first_comment": "What little job does your child love to help with at home? 🏡",
+      "ai_label": true,
+      "quality_passed": true
+    }
+  ]
+}
