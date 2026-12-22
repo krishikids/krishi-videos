@@ -2,6 +2,32 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-004 – The Wobbly Wagon Wheel
+- Date: 2026-12-23 (Wednesday) · Slot: short2 (narrated moral story) · Length: 52.0 s
+- Premise: On a golden autumn afternoon Krishi pulls her red wagon of apples to the park. A stone knocks the front wheel off and the apples tumble. Gullu lifts the wagon with his trunk, Chiku rolls the runaway wheel back, Krishi pushes it on (click!) and the puppy carries apples back. Krishi happily runs off, then stops: "Wait! I forgot to say thank you!" She runs back, thanks Gullu, Chiku and the puppy, and shares her apples; everyone waves at sunset.
+- Moral: gratitude – "When someone helps us, we always say thank you."
+- Krishi look and outfit: pigtails; new 'pumpkin' outfit (pumpkin-orange tee with cream dots, olive shorts)
+- Cast: Krishi, Gullu, Chiku, the cream puppy; narrator
+- Setting: autumn park path at golden hour (teal sky, orange/red/yellow trees, falling leaves), sunset for the moral; falling-leaf gust transitions
+- Music: new original 'meadow' style (strummed ukulele, glockenspiel tune, round bass, brushes), 92 bpm
+- Hashtags (Instagram): #KrishiKids #MoralStoryForKids #GratitudeForKids #KindnessForKids #KidsStories
+- Primary keyword: moral stories for kids
+- YouTube hashtags: #KrishiKids #MoralStoriesForKids #ThankYou #GratitudeForKids #KidsStories #StoryTime #KidsCartoon
+- Keyword research: web search on moral-story and gratitude-story phrases; Indian parenting/education sites (EuroKids, PW Store, Safehugs) and global ones (Care.com, MomJunction) use "short moral stories for kids in English", "moral stories for kids" and gratitude/thank-you story phrases. No search-volume or hashtag-popularity data was available, so tags were chosen for relevance only.
+
+## KG-003 – How to Wash Your Hands for Kids
+- Date: 2026-12-23 (Wednesday) · Slot: short1 (Wednesday: life skills and everyday world, educational) · Length: 36.1 s
+- Premise: Chiku, hands covered in mud from the mud-pie corner, leaps for the bananas; Krishi jumps in: "Stop, Chiku! Muddy hands!" They run to the bathroom basin and Krishi shows the five steps with number badges: wet, soap and rub (Chiku's foam piles on his head), scrub for twenty seconds with the tap turned off (fast-forward timer; backs, fingers and nails), rinse, dry with a towel. Back in the garden they eat bananas under a recap row "Wet, soap, scrub, rinse and dry!"; then Chiku drops his banana in the mud pie: "Oh, Chiku! Wash again!" (loop).
+- Learning objective: how to wash hands in five steps – wet, lather with soap, scrub for at least 20 seconds (backs, between fingers, under nails), rinse, dry with a clean towel. Checked against CDC "About Handwashing" (cdc.gov/clean-hands) and the CDC hand-hygiene FAQ. The 20-second timer is shown sped up and marked with a fast-forward sign.
+- Krishi look and outfit: bob; new 'sprout' outfit (leaf-green tee with white daisies, denim-navy shorts)
+- Cast: Krishi, Chiku
+- Setting: sunny back garden with a white picket fence and mud-pie patch; bright aqua-tiled bathroom with a wide kid-height basin, wall tap, soap pump, yellow towel; soap-bubble wipe transitions
+- Music: new original 'splash' style (toy piano tune, walking upright bass, bubble pops, finger snaps), 116 bpm
+- Hashtags (Instagram): #KrishiKids #HandWashingForKids #WashYourHands #HealthyHabitsForKids #PreschoolLearning
+- Primary keyword: hand washing for kids
+- YouTube hashtags: #KrishiKids #HandWashingForKids #HealthyHabits #KidsLearning #ToddlerLearning #PreschoolLearning #KidsCartoon
+- Keyword research: web search on handwashing-for-kids phrases (UNICEF "How to teach your kids handwashing", Nationwide Children's, CDC family hand-hygiene page, hashtag pages for #washyourhands and #handwashing). No search-volume or hashtag-popularity data was available, so tags were chosen for relevance only.
+
 ## KG-002 – The Puppy's Water Bowl
 - Date: 2026-12-22 (Tuesday) · Slot: short2 (narrated moral story) · Length: 54.8 s
 - Premise: On a rainy morning Mama gives Krishi a job: fill the puppy's water bowl. Krishi promises, then Bip arrives and they dance and play, and she forgets. The thirsty puppy nudges his empty bowl and droops. Krishi notices ("Oh no! I forgot the water!"), stops playing, pours water from a little jug, says sorry; the puppy drinks and licks her hand; Mama hugs her; the rain stops and a rainbow appears.
@@ -22,4 +48,4 @@ Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files li
 - Music: new original 'savanna' style (balafon riff, udu pot drum, shaker, whistle), 104 bpm
 - Hashtags: #Krishi #AnimalFactsForKids #ElephantFacts #PreschoolLearning #KidsCartoon
 
-Next number: KG-003.
+Next number: KG-005.
