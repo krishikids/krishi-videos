@@ -2,6 +2,16 @@
 
 Newest first. Two fixed series every day: SHORT 1 "Who Took It?" (Christmas / snow theme) and SHORT 2 "Papa Tries..." (everyday). Files are in `shorts/YYYY-MM-DD/`.
 
+## Film day 1 – 2026-12-24 (KR-LF-006)
+
+### KR-LF-006 – Who Took It? – "The Great Picnic Mystery" – long film, 7:37
+Premise: a curly tail snatches the picnic one thing at a time: Papa's sandwich, the umbrella, Mama's lemonade, the cake. Clues: crumbs, tiny long-toed footprints, a smiley leaf, a trail of banana peels. Chiku built a surprise picnic for everyone under the big old tree; he says sorry and will ask first. Last beat: the tail takes Papa's sandwich again.
+Openings considered:
+1. Papa lifts his big sandwich, eyes shut ("Mmm!"), a curly tail snatches it and he chomps on air. CHOSEN: the problem, the clue (the tail) and a funny reaction in the first 4 seconds, clear with the sound off.
+2. The family arrives and finds the blanket empty. Weaker: nothing moving, no joke.
+3. Chiku carrying everything up the tree. Gives away the mystery.
+Saved in films/2026-12-24/ and scheduled through Metricool (see film.json).
+
 ## Day 1 – 2026-12-24 (KG-007, KG-008)
 
 Note: an earlier run today made KG-005 (Who Took It? – the Christmas tree star) and KG-006 (Papa Tries... – tying Krishi's ponytail) but could not save them here or schedule them (no write access). Those numbers and stories count as used, so this run made the series' second episodes (the present and the roti).

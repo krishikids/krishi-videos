@@ -2,6 +2,17 @@
 
 Newest first. Long films are numbered KR-LF-003 onwards in this repository (KR-LF-001 and KR-LF-002 were made before 21 December 2026 and are not stored here); never reuse a number. Files live in `films/YYYY-MM-DD/`.
 
+## KR-LF-006 – Who Took It? The Great Picnic Mystery
+- Date: 2026-12-24 (Thursday) · Film day 1 · Series: WHO TOOK IT? · Length: 7:37 (457.5 s) · 1920 × 1080, H.264 + AAC, -14 LUFS
+- Premise: on picnic day the picnic vanishes one thing at a time, each snatched by a curly tail. Five mini-episodes: Papa's sandwich (sunny meadow: Puppy only has his ball, Papa becomes a "blanket monster", a banana peel lands on his head, crumbs lead to the big tree); the umbrella (blue pond: Gullu has his own leaf umbrella, Papa pounces on Puppy in the reeds, tiny long-toed footprints); Mama's lemonade (pink flower hill: "empty hands" Papa, a banana trap, Papa's sneeze, only a peel and a smiley leaf left); the cake (yellow playground: Bip finds Gullu hiding behind the slide and crumbs on Papa, Papa slides down by mistake, glowing banana peels); the surprise (golden evening: Chiku has built a picnic for everyone under the big old tree; he says sorry and will ask first; cake for everyone, a biscuit for Puppy; the tail takes Papa's sandwich once more).
+- Join-in: "Look, look, who took it?" (point left, point right, shrug), once per mini-episode; Krishi signature tune at each episode's clue and at the reveal.
+- Krishi look and outfit: pigtails; new 'cherry' outfit (cream tee with small red cherries, denim-blue shorts)
+- Cast: Krishi, Papa, Mama, the cream puppy, Gullu, Bip, Chiku; narrator. No new characters.
+- Music: six new original cues made in code: 'sunny', 'tiptoe3', 'pondjig', 'blossom', 'playpark', 'treetop'
+- Files: [film](films/2026-12-24/KR-LF-006.mp4) · [thumbnail](films/2026-12-24/KR-LF-006-thumbnail.jpg) · [YouTube text](films/2026-12-24/KR-LF-006-youtube.txt) · [film.json](films/2026-12-24/film.json) · code in [kit-additions/2026-12-24-film](kit-additions/2026-12-24-film)
+- Status: scheduling on YouTube through Metricool (see film.json "scheduled").
+- Note: an earlier run today made KR-LF-005 (also a picnic mystery, the "Picnic-Go-Round") but could not save it here; it was only sent in that run's chat. This film is a new, separate version; KR-LF-005 stays a used number.
+
 ## KR-LF-004 – Krishi and the Lost Teddy
 - Date: 2026-12-23 (Wednesday) · Length: 7:40 (459.7 s) · 1920 × 1080, H.264 + AAC, -14.7 LUFS
 - Premise: Krishi's teddy bear Honey is not on her pillow. Papa helps her remember the three places she went yesterday (a map pops up), and with Puppy they search: the park sandpit, where Chiku helps dig (bucket, spade, shell... and Papa's old glove); the river, where Gullu finds a hairy coconut and remembers the workshop; Bip's workshop, where Bip's scan finds his own brush and his "memory picture" shows Krishi carrying a muddy Honey home. At home Mama explains she gave Honey a bath: he is drying on the washing line. Hug, thank you to Mama, "next time ask everyone at home first", a thank-you picnic for the friends, and bedtime with Honey.
@@ -24,4 +35,4 @@ Newest first. Long films are numbered KR-LF-003 onwards in this repository (KR-L
 - Files: [film](films/2026-12-22/KR-LF-003.mp4) · [thumbnail](films/2026-12-22/KR-LF-003-thumbnail.jpg) · [YouTube text](films/2026-12-22/KR-LF-003-youtube.txt) · code in [kit-additions/2026-12-22-film](kit-additions/2026-12-22-film)
 - Status: waiting for the owner's review. Not uploaded to YouTube.
 
-Next number: KR-LF-005.
+Next number: KR-LF-007.
