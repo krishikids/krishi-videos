@@ -31,5 +31,7 @@
   "sha256": "34b8a47bf8452f04b6c25d96398dec922e46ce13dc6442ee9cf95cbf35f9a310",
   "thumbnail": "KR-LF-006-thumbnail.jpg",
   "quality_passed": true,
-  "scheduled": false
+  "scheduled": true,
+  "youtube_time": "2026-12-24 18:22 Asia/Kolkata",
+  "metricool_post_id": 483718509
 }

@@ -10,7 +10,7 @@ Newest first. Long films are numbered KR-LF-003 onwards in this repository (KR-L
 - Cast: Krishi, Papa, Mama, the cream puppy, Gullu, Bip, Chiku; narrator. No new characters.
 - Music: six new original cues made in code: 'sunny', 'tiptoe3', 'pondjig', 'blossom', 'playpark', 'treetop'
 - Files: [film](films/2026-12-24/KR-LF-006.mp4) · [thumbnail](films/2026-12-24/KR-LF-006-thumbnail.jpg) · [YouTube text](films/2026-12-24/KR-LF-006-youtube.txt) · [film.json](films/2026-12-24/film.json) · code in [kit-additions/2026-12-24-film](kit-additions/2026-12-24-film)
-- Status: scheduling on YouTube through Metricool (see film.json "scheduled").
+- Status: scheduled on YouTube through Metricool for 2026-12-24 18:22 India time (public, Made for Kids, AI label on). Not yet published.
 - Note: an earlier run today made KR-LF-005 (also a picnic mystery, the "Picnic-Go-Round") but could not save it here; it was only sent in that run's chat. This film is a new, separate version; KR-LF-005 stays a used number.
 
 ## KR-LF-004 – Krishi and the Lost Teddy
