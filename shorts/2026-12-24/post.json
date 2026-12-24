@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "day": 1,
-  "scheduled": false,
+  "scheduled": true,
   "videos": [
     {
       "id": "KG-007",
@@ -39,7 +39,12 @@
       "cover_sha256": "29e5f7b53b33899026a49e0db2da3d2a0604f9963b1fe6d423afa3d5b534adf0",
       "ai_label": true,
       "made_for_kids": true,
-      "quality_passed": true
+      "quality_passed": true,
+      "scheduled_times": {
+        "instagram": "2026-12-24T11:07:00+05:30 (10:07 had passed when this run scheduled)",
+        "youtube": "2026-12-24T13:07:00+05:30"
+      },
+      "scheduled": true
     },
     {
       "id": "KG-008",
@@ -78,7 +83,12 @@
       "cover_sha256": "86ca1af88a516c14fd65b1acb8e1943cdf1a9d59929ec42e6b8db9c9bf230b43",
       "ai_label": true,
       "made_for_kids": true,
-      "quality_passed": true
+      "quality_passed": true,
+      "scheduled_times": {
+        "instagram": "2026-12-24T18:12:00+05:30",
+        "youtube": "2026-12-24T17:12:00+05:30"
+      },
+      "scheduled": true
     }
   ]
 }
