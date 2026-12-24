@@ -2,6 +2,27 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-008 – Papa Tries Rolling a Round Roti
+- Date: 2026-12-24 (Thursday) · Slot: short2 · Series: "Papa Tries..." (everyday, no Christmas) · Length: 22.0 s
+- Premise: Papa's "perfectly round" roti comes out like a sock, then like a jump rope, then lands on his head as a hat; Krishi presses a round bowl on the dough for a perfect circle. Papa grabs the pin to go again (loop). No stove, flame or knife.
+- Krishi look and outfit: bob; new 'peach' outfit (peach tee with sky-blue stars, teal shorts)
+- Cast: Krishi, Papa
+- Setting: sunny kitchen, tiled splash-back, jar shelf, teal counter with a wooden board and rolling pin; flour-puff transitions
+- Music: original 'polka' style (pizzicato oom-pah, clarinet, glockenspiel), 126 bpm; Krishi signature tune at the reveal
+- Hashtags (Instagram): #KrishiKids #PapaAndDaughter #FunnyCartoon #IndianKitchen
+
+## KG-007 – Who Took My Present?
+- Date: 2026-12-24 (Thursday) · Slot: short1 · Series: "Who Took It?" (Christmas / snow) · Length: 23.8 s
+- Premise: the big present with Krishi's name scoots away on monkey feet; suspects Puppy (a ribbon) and Papa (stuck in his own tape); the tail gives it away and Chiku pops out with a bow: "I am your present!" The box scoots again (loop).
+- Krishi look and outfit: pigtails; new 'jumper' outfit (cranberry-red top with white snowflakes, forest-green shorts)
+- Cast: Krishi, Chiku, the cream puppy, Papa
+- Setting: cosy living room, decorated tree with fairy lights (decoration only), wrapped presents, purple sofa, snowy window; snowflake transitions
+- Music: original 'sleigh' style (sleigh bells, glockenspiel, pizzicato bass), 120 bpm; Krishi signature tune at the reveal
+- Hashtags (Instagram): #KrishiKids #ChristmasCartoon #KidsCartoon #ToddlerMom
+
+## KG-005, KG-006 – made 2026-12-24 but not saved here
+- An earlier run today made KG-005 (Who Took It? – the Christmas tree star, Chiku posing as a tree) and KG-006 (Papa Tries... – tying Krishi's ponytail) but had no write access to this repository. They were sent in that run's chat. Treat both numbers and stories as used.
+
 ## KG-004 – The Wobbly Wagon Wheel
 - Date: 2026-12-23 (Wednesday) · Slot: short2 (narrated moral story) · Length: 52.0 s
 - Premise: On a golden autumn afternoon Krishi pulls her red wagon of apples to the park. A stone knocks the front wheel off and the apples tumble. Gullu lifts the wagon with his trunk, Chiku rolls the runaway wheel back, Krishi pushes it on (click!) and the puppy carries apples back. Krishi happily runs off, then stops: "Wait! I forgot to say thank you!" She runs back, thanks Gullu, Chiku and the puppy, and shares her apples; everyone waves at sunset.
@@ -48,4 +69,4 @@ Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files li
 - Music: new original 'savanna' style (balafon riff, udu pot drum, shaker, whistle), 104 bpm
 - Hashtags: #Krishi #AnimalFactsForKids #ElephantFacts #PreschoolLearning #KidsCartoon
 
-Next number: KG-005.
+Next number: KG-009.

@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-24",
+  "day": 1,
+  "scheduled": false,
+  "videos": [
+    {
+      "id": "KG-007",
+      "slot": "short1",
+      "series": "Who Took It?",
+      "theme": "Christmas / snow",
+      "title": "Who Took My Present?",
+      "file": "KG-007.mp4",
+      "cover": "KG-007.jpg",
+      "duration_seconds": 23.8,
+      "instagram_caption": "Send this to the one who always peeks at the presents early 😂\n\nKrishi's big present walked away on tiny feet. Was it Puppy? Was it Papa?\nA Christmas cartoon for kids with a sweet surprise inside the box 🎁",
+      "instagram_hashtags": [
+        "#KrishiKids",
+        "#ChristmasCartoon",
+        "#KidsCartoon",
+        "#ToddlerMom"
+      ],
+      "first_comment": "Who did you think took it? 🐒🎁",
+      "youtube_title": "Who Took Krishi's Christmas Present? | Krishi",
+      "youtube_description": "Krishi's big Christmas present walks away on tiny feet! Was it Puppy? Was it Papa, stuck in his own wrapping tape?\nWatch the box closely: the clue is there all along.\nA cheerful Christmas cartoon for kids.\n\n#KrishiKids #ChristmasCartoon #KidsCartoon",
+      "youtube_tags": [
+        "Krishi",
+        "Krishi Kids",
+        "Christmas cartoon for kids",
+        "kids cartoon",
+        "Christmas present surprise",
+        "funny cartoon for kids",
+        "toddler cartoon",
+        "monkey cartoon",
+        "Who Took It"
+      ],
+      "bytes": 9127101,
+      "sha256": "da6e5648a03a3da2162bd85b4486296d01895755f390647bc3cc28d1a7abe989",
+      "cover_bytes": 284285,
+      "cover_sha256": "29e5f7b53b33899026a49e0db2da3d2a0604f9963b1fe6d423afa3d5b534adf0",
+      "ai_label": true,
+      "made_for_kids": true,
+      "quality_passed": true
+    },
+    {
+      "id": "KG-008",
+      "slot": "short2",
+      "series": "Papa Tries...",
+      "theme": "everyday",
+      "title": "Papa Tries Rolling a Round Roti",
+      "file": "KG-008.mp4",
+      "cover": "KG-008.jpg",
+      "duration_seconds": 22.0,
+      "instagram_caption": "Send this to the Papa who says round rotis are easy 😂\n\nPapa's roti came out like a sock, then a jump rope, then a hat. Krishi had one simple trick.\nA funny cartoon for kids and every family kitchen 🫓",
+      "instagram_hashtags": [
+        "#KrishiKids",
+        "#PapaAndDaughter",
+        "#FunnyCartoon",
+        "#IndianKitchen"
+      ],
+      "first_comment": "Who makes the roundest rotis in your home? 😄",
+      "youtube_title": "Papa Tries Rolling a Round Roti | Krishi",
+      "youtube_description": "Papa says rolling a round roti is easy. His first one looks like a sock, the next like a jump rope, and the third lands on his head!\nThen Krishi shows him a simple trick with a round bowl.\n\n#KrishiKids #FunnyCartoon #PapaAndDaughter",
+      "youtube_tags": [
+        "Krishi",
+        "Krishi Kids",
+        "funny cartoon for kids",
+        "Papa Tries",
+        "round roti",
+        "roti making",
+        "papa and daughter",
+        "kids cartoon",
+        "toddler cartoon",
+        "family cartoon"
+      ],
+      "bytes": 5809534,
+      "sha256": "77198d12ed5ed58c105b76b751aa1bfa4f3e7d545fd368b09c4021f1ac3eb6dc",
+      "cover_bytes": 203303,
+      "cover_sha256": "86ca1af88a516c14fd65b1acb8e1943cdf1a9d59929ec42e6b8db9c9bf230b43",
+      "ai_label": true,
+      "made_for_kids": true,
+      "quality_passed": true
+    }
+  ]
+}

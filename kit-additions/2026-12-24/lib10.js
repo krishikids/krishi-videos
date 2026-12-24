@@ -1,0 +1,14 @@
+// 24 Dec 2026 run (KG-007, KG-008). Series helpers for the daily comedy shorts.
+// QUESTION CARD: the series' fixed question-text style (same every day): cream card, raspberry outline, tilted, pops in. Used for the 2-5 s question.
+function qcard(text,u,y=360){const q=cl(u/.22),k=backE(q),L=wrap(text,16),fs=74,h=L.length*fs*1.15+60,w=Math.max(...L.map(l=>l.length))*fs*.56+90;
+ return `<g transform="translate(540 ${y}) rotate(${-3+Math.sin(u*3)*1.2}) scale(${Math.max(.01,k)})"><rect x="${-w/2+10}" y="${-h/2+14}" width="${w}" height="${h}" rx="44" fill="#1d1013" opacity=".25"/><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="44" fill="#FFF6E0" stroke="#D6245C" stroke-width="12"/>${L.map((l,i)=>`<text x="0" y="${(i-(L.length-1)/2)*fs*1.15+fs*.34}" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="800" font-size="${fs}" fill="#1d1013">${l}</text>`).join('')}<circle cx="${w/2-8}" cy="${-h/2+8}" r="34" fill="#D6245C" stroke="#1d1013" stroke-width="6"/><text x="${w/2-8}" y="${-h/2+28}" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="800" font-size="54" fill="#fff">?</text></g>`}
+// Series subtitle: question lines (ending in '?', first one marked Q) use the card; other lines are plain captions.
+function seriesSub(c,t,y,q){if(c.text===q)return qcard(c.text,t-c.a,y);const fs=64,L=wrap(c.text,22),k=.7+.3*sm(cl((t-c.a)/.16));
+ return `<g transform="translate(540 ${y}) scale(${k})" font-family="Poppins, sans-serif" font-weight="700" font-size="${fs}" text-anchor="middle">${L.map((l,i)=>`<text x="0" y="${(i-(L.length-1)/2)*fs*1.12+fs*.3}" fill="${SPK[c.who]||'#fff'}" stroke="#1d1013" stroke-width="${fs*.24}" paint-order="stroke" stroke-linejoin="round">${l}</text>`).join('')}</g>`}
+// Papa arm IK: params so his hand reaches screen point (tx,ty). side 'R' (screen right) or 'L'. bend 1/-1 = elbow out/in.
+function papaReach(p,side,tx,ty,bend=1){const s=p.s||.8,d=side==='R'?1:-1;let lx=(tx-p.x)/s*d,ly=(ty-(p.y-(p.jump||0)))/s;const sx=138,sy=-1010,A=190,B=170;let dx=lx-sx,dy=ly-sy,L=Math.hypot(dx,dy);const m=A+B-1;if(L>m){dx*=m/L;dy*=m/L;L=m}
+ const base=Math.atan2(dx,dy),c=(A*A+L*L-B*B)/(2*A*L),off=Math.acos(Math.max(-1,Math.min(1,c)))*bend;const a=base+off,ex=sx+Math.sin(a)*A,ey=sy+Math.cos(a)*A,b=Math.atan2(sx+dx-ex,sy+dy-ey);
+ return side==='R'?{aR:a*180/PI,bR:b*180/PI}:{aL:a*180/PI,bL:b*180/PI}}
+function papaHand(p,side){const s=p.s||.8,d=side==='R'?1:-1,a=rad(p['a'+side]??12),b=rad(p['b'+side]??6);return [p.x+d*(138+Math.sin(a)*190+Math.sin(b)*170)*s,p.y-(p.jump||0)+(-1010+Math.cos(a)*190+Math.cos(b)*170)*s]}
+// soft falling snow seen through a window (clip to the window rect)
+function snowIn(t,x,y,w,h,n=24){let o='';for(let k=0;k<n;k++){const fx=x+((rnd(k)*w+Math.sin(t*1.3+k)*18)%w+w)%w,fy=y+((t*(40+rnd(k+2)*50)+rnd(k+7)*h)%h);o+=`<circle cx="${fx}" cy="${fy}" r="${4+rnd(k+1)*6}" fill="#fff"/>`}return o}
