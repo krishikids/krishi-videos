@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-25",
+  "youtube_choice": "KG-009",
+  "scheduled": false,
+  "videos": [
+    {
+      "id": "KG-009",
+      "slot": "short1",
+      "format": "Krishi Logic",
+      "troublemaker": "Krishi",
+      "structure": "growing chain (dressing the tree), then a swap",
+      "ending_type": "twist and family hug",
+      "setting": "snowy garden at pink sunrise",
+      "theme": "cheerful general Christmas",
+      "title": "The Tree Is Cold!",
+      "duration_seconds": 25.3,
+      "youtube": true,
+      "instagram_caption": "POV: you finally find your favourite jumper. A tree is wearing it. 🎄\n\nHat, scarf, mittens and Papa's jumper: this tree is ready for winter. Papa is not.\nA funny Christmas cartoon for toddlers, powered by pure toddler logic.",
+      "instagram_hashtags": [
+        "#KrishiKids",
+        "#ToddlerLogic",
+        "#ChristmasCartoonForKids",
+        "#DadLife"
+      ],
+      "first_comment": "What would you put on the tree to keep it warm? 🧣",
+      "youtube_title": "The Tree Is Cold! Now Papa Has No Jumper | Krishi",
+      "youtube_description": "Brrr! The little Christmas tree is shivering in the snow, so Krishi gives it a scarf, a hat and mittens. Then she finds one very big jumper.\nPapa comes outside and he is cold too. Krishi knows exactly what to do!\nA short, funny Christmas cartoon for toddlers and preschoolers.\n\n#KrishiKids #ChristmasCartoon #ToddlerCartoon",
+      "youtube_tags": [
+        "Krishi",
+        "Krishi Kids",
+        "Christmas cartoon for toddlers",
+        "Christmas tree cartoon",
+        "funny cartoon for kids",
+        "winter clothes for kids",
+        "snow cartoon",
+        "Papa and Krishi",
+        "preschool cartoon"
+      ],
+      "made_for_kids": true,
+      "file": "KG-009.mp4",
+      "cover": "KG-009.jpg",
+      "bytes": 12690869,
+      "sha256": "e8c11671dc2c40376626d6d77da1a9e1491316051e54e21e3f83ba90f9b97e0e",
+      "cover_bytes": 263020,
+      "cover_sha256": "3b232dcb6b96a2011cba1674c554e160cc29e7b30889fb7b759a7d2bdad4a39d",
+      "ai_label": true,
+      "quality_passed": true,
+      "scheduled": false
+    },
+    {
+      "id": "KG-010",
+      "slot": "short2",
+      "format": "What Is It?",
+      "troublemaker": "Mama",
+      "structure": "slow creep with one big surprise",
+      "ending_type": "viewers know something Papa does not",
+      "setting": "sunny apricot living room",
+      "theme": "everyday",
+      "title": "What Is Under the Blanket?",
+      "duration_seconds": 25.2,
+      "youtube": false,
+      "instagram_caption": "Mums, where do YOU hide to finish one cookie in peace? 🍪\n\nKrishi is sure the lump is a giant turtle. Turtles do not usually like cookies this much.\nA funny family cartoon for kids, and for anyone who has ever needed five quiet minutes.",
+      "instagram_hashtags": [
+        "#KrishiKids",
+        "#MumLife",
+        "#FunnyFamilyCartoon",
+        "#CartoonsForKids"
+      ],
+      "first_comment": "When did you guess who was under the blanket? 🐢",
+      "file": "KG-010.mp4",
+      "cover": "KG-010.jpg",
+      "bytes": 10111263,
+      "sha256": "ae1c96257c40198cac37389654b353feee6ba96e9a75e4cf94edc5ea247b4434",
+      "cover_bytes": 278421,
+      "cover_sha256": "397e5c4d096aea0d1be8422fc16d198a163d6a5ffde2a88b1bba72d963641909",
+      "ai_label": true,
+      "quality_passed": true,
+      "scheduled": false
+    }
+  ]
+}

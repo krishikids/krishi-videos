@@ -2,6 +2,18 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-010 – What Is Under the Blanket?
+- Date: 2026-12-25 (Friday) · Slot: short2 · Format: What Is It? · Troublemaker: Mama · Structure: slow creep with one big surprise · Ending: viewers know something Papa does not · Length: 25.2 s · Networks: Instagram
+- Premise: a patchwork lump scoots across the floor. Krishi decides it is a giant turtle and offers a leaf; a teal-sleeved hand pushes it away and takes a cookie. Under the blanket is Mama with her mug, having quiet time. Everyone squeezes in; Papa asks what the lump is: "Just a turtle!", and his cookie goes too.
+- Look: pigtails, new 'cloudy' outfit (violet tee with white clouds, lime shorts) · Cast: Krishi, Mama, Papa, the cream puppy · Setting: sunny apricot living room, arched window, cobalt sofa, patchwork transitions · Music: original 'lumpwalk', 104 bpm
+- Hashtags (Instagram): #KrishiKids #MumLife #FunnyFamilyCartoon #CartoonsForKids
+
+## KG-009 – The Tree Is Cold!
+- Date: 2026-12-25 (Friday) · Slot: short1 · Format: Krishi Logic (cheerful Christmas theme) · Troublemaker: Krishi · Structure: growing chain, then a swap · Ending: twist and family hug · Length: 25.3 s · Networks: Instagram, YouTube
+- Premise: the little tree shivers in the snow, so Krishi gives it a scarf, a hat, mittens and Papa's big jumper. Papa comes out shivering; Krishi decides he needs dressing too, and he gets the tree's tinsel, baubles and star: "Now I am the tree!"
+- Look: bob, new 'clementine' coat (orange coat, purple boots) · Cast: Krishi, Papa, a small bird · Setting: snowy garden at pink sunrise, snow-swirl transitions · Music: original 'snowhop', 118 bpm
+- Hashtags (Instagram): #KrishiKids #ToddlerLogic #ChristmasCartoonForKids #DadLife
+
 ## KG-008 – Papa Tries Rolling a Round Roti
 - Date: 2026-12-24 (Thursday) · Slot: short2 · Series: "Papa Tries..." (everyday, no Christmas) · Length: 22.0 s
 - Premise: Papa's "perfectly round" roti comes out like a sock, then like a jump rope, then lands on his head as a hat; Krishi presses a round bowl on the dough for a perfect circle. Papa grabs the pin to go again (loop). No stove, flame or knife.
@@ -69,4 +81,4 @@ Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files li
 - Music: new original 'savanna' style (balafon riff, udu pot drum, shaker, whistle), 104 bpm
 - Hashtags: #Krishi #AnimalFactsForKids #ElephantFacts #PreschoolLearning #KidsCartoon
 
-Next number: KG-009.
+Next number: KG-011.

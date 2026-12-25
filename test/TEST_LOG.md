@@ -1,6 +1,36 @@
 # Krishi comedy shorts – test log
 
-Newest first. Two fixed series every day: SHORT 1 "Who Took It?" (Christmas / snow theme) and SHORT 2 "Papa Tries..." (everyday). Files are in `shorts/YYYY-MM-DD/`.
+Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
+
+## 2026-12-25 (KG-009, KG-010)
+
+New rules from today: varied formats, 2 Reels a day on Instagram, 1 of them also on YouTube.
+
+**YouTube choice: KG-009.** The shivering tree and Krishi running round it with a scarf are clear in the first second, dressing-up is easy to follow for ages 2-5, and the tree-and-Papa swap is a new idea for the channel. KG-010 is a stronger joke for parents, so it suits Instagram.
+
+### KG-010 – What Is It? – "What Is Under the Blanket?" – 25.2 s – Instagram
+Troublemaker: Mama · Structure: slow creep with one big surprise · Ending: viewers know something Papa does not.
+Premise: Krishi thinks a moving blanket is a giant turtle. A hand refuses her leaf and takes a cookie. It is Mama, having quiet time.
+Ideas considered:
+1. The lump under the blanket is Mama hiding to eat a cookie in peace. CHOSEN: true to life for parents, readable without sound, and the plum boots and teal sleeve are clues.
+2. A scary growl in the night turns out to be Mama snoring. Weaker: depends on sound.
+3. A "monster" shape on the washing line turns out to be Papa's pyjamas. Weaker: close to the earlier shadow story.
+Openings considered:
+1. The lump scoots across the floor while Krishi and Puppy leap in the air. CHOSEN: big movement, and the question is obvious.
+2. A hand takes a cookie from the table. Gives away the reveal.
+3. Krishi tiptoeing with a leaf. Unclear at first.
+
+### KG-009 – Krishi Logic – "The Tree Is Cold!" – 25.3 s – Instagram and YouTube
+Troublemaker: Krishi · Structure: growing chain, then a swap · Ending: twist and family hug.
+Premise: Krishi dresses a shivering tree in winter clothes, including Papa's jumper; then dresses cold Papa in the tree's decorations.
+Ideas considered:
+1. The tree is cold, so it wears Papa's jumper and Papa becomes the tree. CHOSEN: one clear visual chain with a swap at the end.
+2. Krishi wraps every single thing in the house as a present, including Papa. Weaker: close to KG-007.
+3. Krishi saves a snowball in the fridge "for summer". Sweet, but has little movement.
+Openings considered:
+1. The tree shivers and Krishi races round it with a long scarf. CHOSEN: movement, sound and the silly idea in the first frame.
+2. Papa opens an empty wardrobe. Clear, but slow and without Krishi.
+3. The tree already wearing the jumper. Funny, but gives away the best picture.
 
 ## Film day 1 – 2026-12-24 (KR-LF-006)
 
