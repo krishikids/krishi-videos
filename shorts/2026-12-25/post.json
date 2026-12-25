@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "youtube_choice": "KG-009",
-  "scheduled": false,
+  "scheduled": true,
   "videos": [
     {
       "id": "KG-009",
@@ -45,7 +45,11 @@
       "cover_sha256": "3b232dcb6b96a2011cba1674c554e160cc29e7b30889fb7b759a7d2bdad4a39d",
       "ai_label": true,
       "quality_passed": true,
-      "scheduled": false
+      "scheduled": true,
+      "scheduled_times": {
+        "instagram": "2026-12-25T10:27:00+05:30 (10:07 was less than 30 minutes away)",
+        "youtube": "2026-12-25T13:07:00+05:30"
+      }
     },
     {
       "id": "KG-010",
@@ -75,7 +79,10 @@
       "cover_sha256": "397e5c4d096aea0d1be8422fc16d198a163d6a5ffde2a88b1bba72d963641909",
       "ai_label": true,
       "quality_passed": true,
-      "scheduled": false
+      "scheduled": true,
+      "scheduled_times": {
+        "instagram": "2026-12-25T18:12:00+05:30"
+      }
     }
   ]
 }
