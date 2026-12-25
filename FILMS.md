@@ -11,7 +11,7 @@ Newest first. Long films are numbered KR-LF-003 onwards in this repository (KR-L
 - Cast: Krishi, Papa, Mama, the cream puppy, Gullu, Chiku, Bip; narrator. No new characters.
 - Music: one new original tune in 20 arrangements made in code (shanty, ukulele, storm reel, cello, harp and celesta, waltz, full strings and more)
 - Files: [film](films/2026-12-25/KR-LF-007.mp4) · [thumbnail](films/2026-12-25/KR-LF-007-thumbnail.jpg) · [YouTube text](films/2026-12-25/KR-LF-007-youtube.txt) · [film.json](films/2026-12-25/film.json) · code in [kit-additions/2026-12-25-film](kit-additions/2026-12-25-film)
-- Status: see film.json.
+- Status: scheduled on YouTube through Metricool for 2026-12-25 18:22 India time (public, Made for Kids, AI label on). Not yet published.
 
 ## KR-LF-006 – Who Took It? The Great Picnic Mystery
 - Date: 2026-12-24 (Thursday) · Film day 1 · Series: WHO TOOK IT? · Length: 7:37 (457.5 s) · 1920 × 1080, H.264 + AAC, -14 LUFS
