@@ -2,6 +2,17 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2026-12-25 film (KR-LF-007)
+
+### KR-LF-007 – "The Sneezy Sea" – long film, 8:24 – YouTube
+Story type: F imagination · Troublemaker: Mama's sneezes · Structure: one continuous adventure where each sneeze causes the next problem · Ending: a gift and a warm family moment.
+Premise: Krishi sails a cardboard box over a blanket sea to bring poorly Mama a secret present: a paper sun.
+Ideas considered:
+1. The Sneezy Sea (F): pretend sea in the living room, faraway sneezes make the waves. CHOSEN: the freshest world for the channel, a clear goal with a secret, a join-in phrase that is also good manners, and a gift ending no earlier film has.
+2. Papa Does Everything Today (A): Papa takes over Mama's day and each fix makes a new mess. Strong, but it stays at home with everyday jobs, close to KR-LF-003 and the roti short. Kept for later.
+3. The Night of the Missing Lights (B): a cosy lights-out mystery. Third search story in a row after KR-LF-004 and KR-LF-006. Kept for later.
+Compared with the last 3 films: not a party (003), not a search with bedtime (004), not mini-episodes with a taker (006).
+
 ## 2026-12-25 (KG-009, KG-010)
 
 New rules from today: varied formats, 2 Reels a day on Instagram, 1 of them also on YouTube.

@@ -2,6 +2,17 @@
 
 Newest first. Long films are numbered KR-LF-003 onwards in this repository (KR-LF-001 and KR-LF-002 were made before 21 December 2026 and are not stored here); never reuse a number. Files live in `films/YYYY-MM-DD/`.
 
+## KR-LF-007 – The Sneezy Sea
+- Date: 2026-12-25 (Friday, run by hand) · Length: 8:24 (503.6 s) · 1920 × 1080, H.264 + AAC, -14 LUFS
+- Story type: F imagination story · Troublemaker: Mama's sneezes (she has a cold) · Structure: one continuous adventure, each sneeze causes the next problem · Ending: a gift for someone and a warm family moment · Setting: the living room as a blanket-and-paper sea
+- Premise: Krishi shouts "The floor is the sea!" and the living room floods with stitched blanket waves. She and Papa sail a cardboard box to take a secret present to Mama, who is in her armchair on far-away Mama Island. A sneeze makes a giant wave; a soft, breathing island is Gullu under a green rug; the next sneeze fills Gullu's ears and the boat flies; up in the washing clouds it rains socks (find the matching pair) and pirate Chiku joins; the biggest sneeze throws the present into the sea. Puppy sees his best ball and a little light, and chooses the box. In the dark Bip is the lighthouse, Papa's pyjamas are the new sail, and everybody blows. The present is a paper sun Krishi made, because the real one did not come. Papa hangs it in the window, the rain stops: two suns. Mama climbs into the boat, the box goes flat, "Now it is a raft!"
+- Join-in: "Bless you, Mama!" after each sneeze; count the bubbles; blow the sail. Krishi signature tune twice: Puppy returns with the present, and the sun rises.
+- Krishi look and outfit: bob; new 'paperboat' outfit (white tee with coral sleeves, coral waves and a paper boat, navy shorts), paper hat from the captain scene
+- Cast: Krishi, Papa, Mama, the cream puppy, Gullu, Chiku, Bip; narrator. No new characters.
+- Music: one new original tune in 20 arrangements made in code (shanty, ukulele, storm reel, cello, harp and celesta, waltz, full strings and more)
+- Files: [film](films/2026-12-25/KR-LF-007.mp4) · [thumbnail](films/2026-12-25/KR-LF-007-thumbnail.jpg) · [YouTube text](films/2026-12-25/KR-LF-007-youtube.txt) · [film.json](films/2026-12-25/film.json) · code in [kit-additions/2026-12-25-film](kit-additions/2026-12-25-film)
+- Status: see film.json.
+
 ## KR-LF-006 – Who Took It? The Great Picnic Mystery
 - Date: 2026-12-24 (Thursday) · Film day 1 · Series: WHO TOOK IT? · Length: 7:37 (457.5 s) · 1920 × 1080, H.264 + AAC, -14 LUFS
 - Premise: on picnic day the picnic vanishes one thing at a time, each snatched by a curly tail. Five mini-episodes: Papa's sandwich (sunny meadow: Puppy only has his ball, Papa becomes a "blanket monster", a banana peel lands on his head, crumbs lead to the big tree); the umbrella (blue pond: Gullu has his own leaf umbrella, Papa pounces on Puppy in the reeds, tiny long-toed footprints); Mama's lemonade (pink flower hill: "empty hands" Papa, a banana trap, Papa's sneeze, only a peel and a smiley leaf left); the cake (yellow playground: Bip finds Gullu hiding behind the slide and crumbs on Papa, Papa slides down by mistake, glowing banana peels); the surprise (golden evening: Chiku has built a picnic for everyone under the big old tree; he says sorry and will ask first; cake for everyone, a biscuit for Puppy; the tail takes Papa's sandwich once more).
@@ -35,4 +46,4 @@ Newest first. Long films are numbered KR-LF-003 onwards in this repository (KR-L
 - Files: [film](films/2026-12-22/KR-LF-003.mp4) · [thumbnail](films/2026-12-22/KR-LF-003-thumbnail.jpg) · [YouTube text](films/2026-12-22/KR-LF-003-youtube.txt) · code in [kit-additions/2026-12-22-film](kit-additions/2026-12-22-film)
 - Status: waiting for the owner's review. Not uploaded to YouTube.
 
-Next number: KR-LF-007.
+Next number: KR-LF-008.
