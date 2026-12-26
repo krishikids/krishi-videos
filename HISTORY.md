@@ -2,6 +2,18 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-012 – Freeze! Who Moves First?
+- Date: 2026-12-26 (Saturday) · Slot: short2 · Format: Mama Surprises · Troublemaker: a butterfly, a ball and sleep · Structure: contest, one player out at a time · Ending: the unexpected winner wins, and the freeze joke returns · Length: 25.3 s · Networks: Instagram
+- Premise: a freeze-dance game on the roof. A butterfly gets Papa, a ball gets Puppy, the butterfly gets Krishi. Mama, behind a tower of towels, never moves: she is asleep standing up. She gets the medal, mumbles "Five more minutes", and everyone freezes again.
+- Look: pigtails, new 'glow' outfit (lemon tee with purple stars, magenta shorts) · Cast: Krishi, Mama, Papa, the cream puppy · Setting: roof terrace at violet dusk, string lights · Music: original 'roofdisco', 118 bpm (stops for the freeze)
+- Hashtags (Instagram): #KrishiKids #FreezeDance #MomHumor #ToddlerLife
+
+## KG-011 – Something Is Pulling Back!
+- Date: 2026-12-26 (Saturday) · Slot: short1 · Format: Friends in a Muddle · Troublemaker: the mix-up itself · Structure: mix-up between two sides, shown from both ends · Ending: Krishi is wrong and laughs · Length: 25.0 s · Networks: Instagram, YouTube
+- Premise: Krishi and Gullu pull a rope through a hedge and think a dinosaur has it; Chiku and Bip pull the other end and think it is a monster. Papa helps, everyone flies through the hedge, and they meet nose to nose.
+- Look: bob, new 'poppy' outfit (poppy-orange tee with cream dots, blue shorts) · Cast: Krishi, Gullu, Chiku, Bip, Papa, the cream puppy · Setting: sunny park, tall flowering hedge, pink blossom trees · Music: original 'hoedown', 138 bpm
+- Hashtags (Instagram): #KrishiKids #TugOfWar #ParentingHumor #PreschoolCartoon
+
 ## KG-010 – What Is Under the Blanket?
 - Date: 2026-12-25 (Friday) · Slot: short2 · Format: What Is It? · Troublemaker: Mama · Structure: slow creep with one big surprise · Ending: viewers know something Papa does not · Length: 25.2 s · Networks: Instagram
 - Premise: a patchwork lump scoots across the floor. Krishi decides it is a giant turtle and offers a leaf; a teal-sleeved hand pushes it away and takes a cookie. Under the blanket is Mama with her mug, having quiet time. Everyone squeezes in; Papa asks what the lump is: "Just a turtle!", and his cookie goes too.
@@ -81,4 +93,4 @@ Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files li
 - Music: new original 'savanna' style (balafon riff, udu pot drum, shaker, whistle), 104 bpm
 - Hashtags: #Krishi #AnimalFactsForKids #ElephantFacts #PreschoolLearning #KidsCartoon
 
-Next number: KG-011.
+Next number: KG-013.

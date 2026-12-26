@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-26",
+  "youtube_choice": "KG-011",
+  "scheduled": false,
+  "videos": [
+    {
+      "id": "KG-011",
+      "slot": "short1",
+      "format": "Friends in a Muddle",
+      "troublemaker": "the mix-up itself (two teams on one rope)",
+      "structure": "mix-up between two sides, shown from both ends",
+      "ending_type": "Krishi is wrong and laughs",
+      "setting": "sunny park with a tall flowering hedge and pink blossom trees",
+      "title": "Something Is Pulling Back!",
+      "youtube": true,
+      "highlighted_words": [
+        "Pull",
+        "dinosaur"
+      ],
+      "instagram_caption": "Every family argument, explained with one rope and one hedge. 🌿\n\nKrishi is sure a dinosaur has the other end. On the far side, Chiku and Bip are sure it is a monster. Nobody lets go.\nTug of war for toddlers, plus one very strong Papa.",
+      "instagram_hashtags": [
+        "#KrishiKids",
+        "#TugOfWar",
+        "#ParentingHumor",
+        "#PreschoolCartoon"
+      ],
+      "first_comment": "Dinosaur or monster: what did your little one guess? 🦕",
+      "youtube_title": "Something Is Pulling Back! Is It a Dinosaur? | Krishi",
+      "youtube_description": "Krishi and Gullu pull a rope through a tall green hedge, and something pulls right back! Is it a dinosaur? Is it a monster?\nPeek at the other side, count who is pulling, and wait for the big POP.\nA silly tug of war story with simple words for children aged 2 to 5.\n\n#KrishiKids #TugOfWar #CartoonForToddlers",
+      "youtube_tags": [
+        "Krishi",
+        "Krishi Kids",
+        "tug of war for kids",
+        "funny cartoon for toddlers",
+        "dinosaur guess for kids",
+        "elephant and monkey cartoon",
+        "robot cartoon for kids",
+        "cartoon with simple words",
+        "preschool story"
+      ],
+      "made_for_kids": true,
+      "file": "KG-011.mp4",
+      "cover": "KG-011.jpg",
+      "subtitle_file": "KG-011.srt",
+      "duration_seconds": 25.0,
+      "bytes": 11892724,
+      "sha256": "69a8409d6e65c6aceae2e14804491a1bca47b72556eab747af871b02ce987366",
+      "quality_passed": true,
+      "captions_checked": true,
+      "scheduled": false
+    },
+    {
+      "id": "KG-012",
+      "slot": "short2",
+      "format": "Mama Surprises",
+      "troublemaker": "a butterfly, a rolling ball and sleep",
+      "structure": "contest, one player out at a time",
+      "ending_type": "the unexpected winner wins, and the freeze joke returns",
+      "setting": "roof terrace at violet dusk with string lights",
+      "title": "Freeze! Who Moves First?",
+      "youtube": false,
+      "highlighted_words": [
+        "freeze",
+        "out",
+        "asleep"
+      ],
+      "instagram_caption": "Mama did not come to play. She came to rest her eyes. 😴\n\nThe freeze dance game for kids has one rule: if you move, you are out. Papa lasts four seconds.\nWatch the tower of towels very closely.",
+      "instagram_hashtags": [
+        "#KrishiKids",
+        "#FreezeDance",
+        "#MomHumor",
+        "#ToddlerLife"
+      ],
+      "first_comment": "Who would be out first in your house? 🦋",
+      "made_for_kids": true,
+      "file": "KG-012.mp4",
+      "cover": "KG-012.jpg",
+      "subtitle_file": "KG-012.srt",
+      "duration_seconds": 25.3,
+      "bytes": 12644187,
+      "sha256": "2cfd1dc9d0a7ad086fbb9a794a85c19a73a45511a17bf9594f803caa1e17ac07",
+      "quality_passed": true,
+      "captions_checked": true,
+      "scheduled": false
+    }
+  ]
+}

@@ -2,6 +2,36 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2026-12-26 (KG-011, KG-012)
+
+New from today: word-by-word burned-in captions (Fredoka Bold) timed from the final voice files with a free speech recogniser, plus an SRT for each video.
+
+**YouTube choice: KG-011.** It opens in the middle of a pull with a clear question, both sides of the joke can be seen without sound, and one rope with two teams is a new idea for the channel. KG-012 has the stronger joke for parents, so it suits Instagram.
+
+### KG-012 – Mama Surprises – "Freeze! Who Moves First?" – 25.3 s – Instagram
+Troublemaker: a butterfly, a ball and sleep · Structure: contest, one out at a time · Ending: the unexpected winner wins, and the freeze joke returns.
+Premise: Mama wins freeze dance because she has fallen asleep standing up behind a tower of towels.
+Ideas considered:
+1. Mama wins the freeze game because she is asleep. CHOSEN: very true for parents, a contest is a new structure, and the hidden face makes the reveal clear without sound.
+2. A ball is stuck in a tree, everyone throws something else up, and Mama frees it all with one bump. Very funny, but it is a growing chain like KG-009. Kept for later.
+3. Everyone is on a chair because of a tiny frog; Mama carries it out. Weaker: a common joke.
+Openings considered:
+1. The whole family dancing, Mama's towel tower swaying. CHOSEN: colour and movement at once.
+2. Everyone already frozen. Funny, but the first second would look like a still picture.
+3. Krishi pressing the radio button. Slow.
+
+### KG-011 – Friends in a Muddle – "Something Is Pulling Back!" – 25.0 s – Instagram and YouTube
+Troublemaker: the mix-up itself · Structure: mix-up between two sides · Ending: Krishi is wrong and laughs.
+Premise: two teams pull one rope through a hedge; each thinks the other is a beast.
+Ideas considered:
+1. One rope, one hedge, two teams. CHOSEN: strong movement, and children know the secret before Krishi does.
+2. Gullu and Chiku swap hats and everyone mixes them up. Weaker: they look too different for it to work.
+3. Five friends try to share one tiny umbrella. Sweet, but close to a growing chain.
+Openings considered:
+1. Krishi and Gullu leaning right back on the rope. CHOSEN: big effort and an unseen puller in the first frame.
+2. A rope snaking into the hedge by itself. Mysterious, but no characters.
+3. Both teams together from above. Gives away the joke.
+
 ## 2026-12-25 film (KR-LF-007)
 
 ### KR-LF-007 – "The Sneezy Sea" – long film, 8:24 – YouTube
