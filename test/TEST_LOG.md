@@ -2,6 +2,34 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2026-12-27 (KG-013, KG-014)
+
+**YouTube choice: KG-013.** Empty pyjamas sprinting along a beach are funny and clear in the first frame, the chase needs no words for ages 2-5, and running clothes are a new idea for the channel. KG-014 has the stronger parent joke, so it suits Instagram.
+
+### KG-014 – Papa Tries... – "It Is So Quiet Today" – 25.7 s – Instagram
+Troublemaker: Krishi and her friends · Structure: one long take, the background tells the joke · Ending: Papa joins in, a sweet twist.
+Premise: Papa tells Mama on the phone that all is quiet while the whole room is carried away behind him, chair included. It has become a rocket that needs a captain.
+Ideas considered:
+1. The quiet phone call with the room disappearing. CHOSEN: true for every parent, a first single-shot video, and viewers see everything Papa misses.
+2. Papa tries to stay awake at story time and Krishi reads to him. Sweet, but close to sleepy Mama in KG-012.
+3. Papa tries to fold a fitted sheet and becomes a ghost. Funny, but close to the blanket in KG-010.
+Openings considered:
+1. Papa smiling on the phone while Krishi races past with the lamp on her head. CHOSEN: the whole joke in the first frame.
+2. An empty room with Papa in the last chair. Clear, but gives away the chain.
+3. Papa dialling the phone. Slow.
+
+### KG-013 – Who Took It? – "Papa's Pyjamas Are Running Away!" – 26.0 s – Instagram and YouTube
+Troublemaker: the wind · Structure: a chase that turns round · Ending: the troublemaker wins.
+Premise: the sea wind fills Papa's pyjamas and they run off; the wind turns and they chase him; a hug makes them bunny ears; then the shirt escapes too.
+Ideas considered:
+1. Pyjamas that run away by themselves. CHOSEN: a new and very visual "taker", big movement throughout, and a clear turn in the middle.
+2. Krishi's shoe is missing and she is wearing both on one foot. Cute, but small on screen.
+3. Papa's glasses are missing and on his head. Very true, but a common joke.
+Openings considered:
+1. The pyjamas in full sprint with Papa, Krishi and Puppy behind. CHOSEN: movement, sound and problem at once.
+2. The pyjamas unpeg themselves from the line. Good, but slower; used for the shirt at the end.
+3. Papa looking at an empty washing line. Static.
+
 ## 2026-12-26 (KG-011, KG-012)
 
 New from today: word-by-word burned-in captions (Fredoka Bold) timed from the final voice files with a free speech recogniser, plus an SRT for each video.

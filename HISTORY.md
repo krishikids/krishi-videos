@@ -2,6 +2,18 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-014 – It Is So Quiet Today
+- Date: 2026-12-27 (Sunday) · Slot: short2 · Format: Papa Tries... · Troublemaker: Krishi and her friends · Structure: one long take, the background tells the joke · Ending: Papa joins in, sweet twist · Length: 25.7 s · Networks: Instagram
+- Premise: Papa tells Mama on the phone that it is quiet. Behind him Krishi, Chiku, Puppy and Gullu carry off the lamp, plant, cushion, rug, picture (Krishi freezes inside the frame) and at last his chair. They have built a rocket: "Mama, I will be late. I am going to the moon!"
+- Look: pigtails, new 'confetti' outfit (cream tee with bright spots, violet shorts) · Cast: Krishi, Papa, Chiku, Gullu, the cream puppy · Setting: butter-yellow living room, teal floor, red armchair · Music: original 'loungecall', 112 bpm
+- Hashtags (Instagram): #KrishiKids #ParentingReality #PapaLife #FamilyCartoon #PretendPlay
+
+## KG-013 – Papa's Pyjamas Are Running Away!
+- Date: 2026-12-27 (Sunday) · Slot: short1 · Format: Who Took It? · Troublemaker: the wind · Structure: a chase that turns round · Ending: the troublemaker wins · Length: 26.0 s · Networks: Instagram, YouTube
+- Premise: the wind fills Papa's heart pyjamas and they run along the beach. Papa lands in a pool, the wind stops ("They are asleep"), then turns and the pyjamas chase Papa. "Give them a big hug!" They land on his head as bunny ears, and the pyjama shirt runs off.
+- Look: bob, new 'sailor' outfit (white tee with navy stripes, yellow shorts) · Cast: Krishi, Papa, the cream puppy · Setting: windy seaside, striped beach huts with pinwheels · Music: original 'seagalop', 152 bpm
+- Hashtags (Instagram): #KrishiKids #LaundryDay #DadHumor #ToddlerCartoon
+
 ## KG-012 – Freeze! Who Moves First?
 - Date: 2026-12-26 (Saturday) · Slot: short2 · Format: Mama Surprises · Troublemaker: a butterfly, a ball and sleep · Structure: contest, one player out at a time · Ending: the unexpected winner wins, and the freeze joke returns · Length: 25.3 s · Networks: Instagram
 - Premise: a freeze-dance game on the roof. A butterfly gets Papa, a ball gets Puppy, the butterfly gets Krishi. Mama, behind a tower of towels, never moves: she is asleep standing up. She gets the medal, mumbles "Five more minutes", and everyone freezes again.
@@ -93,4 +105,4 @@ Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files li
 - Music: new original 'savanna' style (balafon riff, udu pot drum, shaker, whistle), 104 bpm
 - Hashtags: #Krishi #AnimalFactsForKids #ElephantFacts #PreschoolLearning #KidsCartoon
 
-Next number: KG-013.
+Next number: KG-015.

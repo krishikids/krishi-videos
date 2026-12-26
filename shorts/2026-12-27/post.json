@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-27",
+ "youtube_choice": "KG-013",
+ "scheduled": false,
+ "videos": [
+  {
+   "id": "KG-013",
+   "slot": "short1",
+   "format": "Who Took It?",
+   "troublemaker": "the wind",
+   "structure": "a chase that turns round",
+   "ending_type": "the troublemaker wins",
+   "setting": "windy seaside with striped beach huts",
+   "title": "Papa's Pyjamas Are Running Away!",
+   "youtube": true,
+   "duration_seconds": 26.0,
+   "highlighted_words": [
+    "away",
+    "asleep",
+    "bunny"
+   ],
+   "instagram_caption": "Laundry day update: the pyjamas have left without us. 🏃\n\nThe sea wind filled them up and off they went. Papa chased the pyjamas. Then the pyjamas chased Papa.\nA funny beach cartoon for toddlers, with one very surprising hat.",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#LaundryDay",
+    "#DadHumor",
+    "#ToddlerCartoon"
+   ],
+   "first_comment": "What has the wind stolen from your washing line? 💨",
+   "youtube_title": "Papa's Pyjamas Are Running Away! | Krishi",
+   "youtube_description": "Whoosh! The wind fills Papa's heart pyjamas and they run off along the beach all by themselves. Papa runs, Krishi runs, Puppy runs too.\nThen the wind turns round, and guess who gets chased?\nA silly windy day story for little ones aged 2 to 5, with easy words to read along.\n\n#KrishiKids #WindyDay #FunnyKidsCartoon",
+   "youtube_tags": [
+    "Krishi",
+    "Krishi Kids",
+    "windy day for kids",
+    "funny pyjamas cartoon",
+    "beach cartoon for toddlers",
+    "papa and krishi",
+    "silly chase cartoon",
+    "bunny ears",
+    "easy words for toddlers"
+   ],
+   "made_for_kids": true,
+   "ai_label": true,
+   "file": "KG-013.mp4",
+   "cover": "KG-013.jpg",
+   "subtitle_file": "KG-013.srt",
+   "bytes": 15825899,
+   "sha256": "9afba4548d2cdd28b29d9a1910ca054c69b285378342b2a1bd78a8438a8d678c",
+   "cover_bytes": 273802,
+   "cover_sha256": "62009c46c5a92aa20463f6aefda57ea78a9a756dc9f1a56f96f00675650e1181",
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  },
+  {
+   "id": "KG-014",
+   "slot": "short2",
+   "format": "Papa Tries...",
+   "troublemaker": "Krishi and her friends",
+   "structure": "one long take where the background tells the joke",
+   "ending_type": "Papa joins in: a sweet twist",
+   "setting": "butter-yellow living room with a teal floor",
+   "title": "It Is So Quiet Today",
+   "youtube": false,
+   "duration_seconds": 25.7,
+   "highlighted_words": [
+    "quiet",
+    "missing",
+    "moon"
+   ],
+   "instagram_caption": "\"It is so quiet today\" and other famous last words. 📞\n\nPapa is on the phone. Everything is fine. Please do not look at the wall, the rug or the lamp.\nWhat really happens when toddlers go quiet, in one single shot. Did you spot the moment Krishi froze?",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#ParentingReality",
+    "#PapaLife",
+    "#FamilyCartoon",
+    "#PretendPlay"
+   ],
+   "first_comment": "What did your little one build the last time it went quiet? 🚀",
+   "made_for_kids": true,
+   "ai_label": true,
+   "file": "KG-014.mp4",
+   "cover": "KG-014.jpg",
+   "subtitle_file": "KG-014.srt",
+   "bytes": 8598074,
+   "sha256": "53c13a6ed7704ba0d6510a9cd13ad6bf18a0dc91fd72a0ccb39e2653dc8648e0",
+   "cover_bytes": 238038,
+   "cover_sha256": "72e5653f2f47ec60d68a8973608ddd57e0f13a941420d64f17eb49fea69ea756",
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  }
+ ]
+}
