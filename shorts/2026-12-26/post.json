@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "youtube_choice": "KG-011",
-  "scheduled": false,
+  "scheduled": true,
   "videos": [
     {
       "id": "KG-011",
@@ -47,7 +47,7 @@
       "sha256": "69a8409d6e65c6aceae2e14804491a1bca47b72556eab747af871b02ce987366",
       "quality_passed": true,
       "captions_checked": true,
-      "scheduled": false
+      "scheduled": true
     },
     {
       "id": "KG-012",
@@ -64,7 +64,7 @@
         "out",
         "asleep"
       ],
-      "instagram_caption": "Mama did not come to play. She came to rest her eyes. 😴\n\nThe freeze dance game for kids has one rule: if you move, you are out. Papa lasts four seconds.\nWatch the tower of towels very closely.",
+      "instagram_caption": "Mama did not come to play. She came to rest her eyes. 😴\n\nThe freeze dance game for kids has one rule: if you move, you are out. Papa lasts about five seconds.\nWatch the tower of towels very closely.",
       "instagram_hashtags": [
         "#KrishiKids",
         "#FreezeDance",
@@ -81,7 +81,7 @@
       "sha256": "2cfd1dc9d0a7ad086fbb9a794a85c19a73a45511a17bf9594f803caa1e17ac07",
       "quality_passed": true,
       "captions_checked": true,
-      "scheduled": false
+      "scheduled": true
     }
   ]
 }
