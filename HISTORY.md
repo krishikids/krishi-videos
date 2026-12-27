@@ -2,6 +2,18 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-016 – Krishi Plants a Sock
+- Date: 2026-12-28 (Monday) · Slot: short2 · Format: Krishi Logic · Troublemaker: Krishi, with secret help from Mama · Structure: a silly guess that comes true overnight · Ending: viewers know something Papa and Mama do not · Length: 25.9 s · Networks: Instagram
+- Premise: Krishi plants a sock to grow more socks. At night Mama has no room on the washing line and hangs the socks on the bare little tree. "It grew!" Then Papa cannot find the TV remote: Krishi is watering it, and Puppy brings a slipper.
+- Look: pigtails, new 'sunny' outfit (sky-blue tee with yellow suns, tangerine shorts) · Cast: Krishi, Mama, Papa, the cream puppy · Setting: balcony with coral wall and mint tiles, day, sunset, night, dawn · Music: original 'sockrag', 108 bpm
+- Hashtags (Instagram): #KrishiKids #ToddlerLogic #MomLife #LostRemote #CartoonForToddlers
+
+## KG-015 – Whose Giant Feet Are These?
+- Date: 2026-12-28 (Monday) · Slot: short1 · Format: What Is It? · Troublemaker: a tiny duckling in Papa's swim flippers · Structure: a reveal in reverse (giant clue first, tiny owner last) · Ending: smooth loop · Length: 25.8 s · Networks: Instagram, YouTube
+- Premise: giant webbed footprints and loud slaps by the pond. Krishi expects a duck as big as a house; out of the reeds come huge flippers with a tiny duckling in them. Everyone marches, Chiku gets a muddy face, and the last stamp lands on the lens: the first footprint again.
+- Look: bob, new 'drizzle' outfit (coral tee with white raindrops, navy shorts) · Cast: Krishi, Gullu, Chiku, a duckling (guest, no voice) · Setting: muddy pond, reeds, mint sky · Music: original 'mudstomp', 124 bpm
+- Hashtags (Instagram): #KrishiKids #MuddyPuddles #DuckCartoon #ToddlerFun
+
 ## KG-014 – It Is So Quiet Today
 - Date: 2026-12-27 (Sunday) · Slot: short2 · Format: Papa Tries... · Troublemaker: Krishi and her friends · Structure: one long take, the background tells the joke · Ending: Papa joins in, sweet twist · Length: 25.7 s · Networks: Instagram
 - Premise: Papa tells Mama on the phone that it is quiet. Behind him Krishi, Chiku, Puppy and Gullu carry off the lamp, plant, cushion, rug, picture (Krishi freezes inside the frame) and at last his chair. They have built a rocket: "Mama, I will be late. I am going to the moon!"

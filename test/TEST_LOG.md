@@ -2,6 +2,35 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2026-12-28 (KG-015, KG-016)
+
+**YouTube choice: KG-015.** A footprint bigger than Krishi explains itself in the first frame, big and small is easy for ages 2-5, and the duckling reveal needs no words. KG-016 has the stronger joke for parents (the lost remote), so it suits Instagram.
+Note: KG-013 was not published on YouTube on 27 December (upload quota error in Metricool). It was not reposted.
+
+### KG-016 – Krishi Logic – "Krishi Plants a Sock" – 25.9 s – Instagram
+Troublemaker: Krishi, with secret help from Mama · Structure: a silly guess that comes true overnight · Ending: viewers know something Papa and Mama do not.
+Premise: one planted sock becomes a sock tree, because Mama ran out of washing line. Next she plants the TV remote.
+Ideas considered:
+1. Plant a sock, get a sock tree. CHOSEN: real toddler reasoning, a big colourful picture at the reveal, and an answer to where the remote goes.
+2. The Moon keeps following Krishi home, so she tells it to go to bed. Sweet, but close to the earlier Moon story.
+3. Krishi puts plasters on everything that is "hurt": a cracked cup, a banana, Papa's torn jeans. Good, but a growing chain like KG-009. Kept for later.
+Openings considered:
+1. Krishi pushing a stripy sock into a flower pot, soil flying. CHOSEN: the silly idea is in the first frame.
+2. Krishi watering an empty pot. The sock is not seen.
+3. Mama counting odd socks. Slow, and without Krishi.
+
+### KG-015 – What Is It? – "Whose Giant Feet Are These?" – 25.8 s – Instagram and YouTube
+Troublemaker: a tiny duckling in Papa's flippers · Structure: a reveal in reverse · Ending: smooth loop (the last stamp on the lens becomes the first footprint).
+Premise: giant webbed prints lead to a very small, very proud duckling.
+Ideas considered:
+1. Giant prints, tiny duckling in flippers. CHOSEN: a new clue-first structure, big sounds and movement, and a surprise that is clear without sound.
+2. A walking mountain with leafy hair is Papa carrying all the shopping in one trip. Very true for parents, but close to the moving lump in KG-010. Kept for a "Papa Tries".
+3. A strange growl in the kitchen is Papa's tummy. Depends on sound.
+Openings considered:
+1. Krishi landing in a footprint bigger than she is, mud flying. CHOSEN: scale, movement and question at once.
+2. Flippers stamping past the camera. Exciting, but gives away the answer.
+3. Friends asleep, woken by a slap. Slower.
+
 ## 2026-12-27 film (KR-LF-008)
 
 ### KR-LF-008 – "The Wake-Up Machine" – long film, 8:13 – YouTube

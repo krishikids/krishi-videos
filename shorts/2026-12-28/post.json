@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-28",
+ "youtube_choice": "KG-015",
+ "scheduled": false,
+ "videos": [
+  {
+   "id": "KG-015",
+   "slot": "short1",
+   "format": "What Is It?",
+   "troublemaker": "a tiny duckling in Papa's swim flippers",
+   "structure": "a reveal in reverse: giant clue first, tiny owner last",
+   "ending_type": "smooth loop",
+   "setting": "muddy pond with tall reeds",
+   "title": "Whose Giant Feet Are These?",
+   "youtube": true,
+   "duration_seconds": 25.8,
+   "highlighted_words": [
+    "giant",
+    "duck",
+    "small"
+   ],
+   "instagram_caption": "Footprints this big, and nobody at home is admitting anything. 🦆\n\nKrishi, Gullu and Chiku follow the giant tracks round a muddy pond. Slap. Slap. Slap.\nA funny duck cartoon for toddlers who love puddles, mud and a very silly surprise.",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#MuddyPuddles",
+    "#DuckCartoon",
+    "#ToddlerFun"
+   ],
+   "first_comment": "Who did your little one guess was making the footprints? 👣",
+   "youtube_title": "Who Made These GIANT Footprints? | Krishi",
+   "youtube_description": "SLAP! SLAP! Something with enormous feet is walking round the pond. Krishi thinks it must be a duck as big as a house.\nWatch the reeds, and see who steps out in Papa's flippers!\nA gentle guessing story about big and small for children aged 2 to 5, with words on screen.\n\n#KrishiKids #DuckCartoon #BigAndSmall",
+   "youtube_tags": [
+    "Krishi",
+    "Krishi Kids",
+    "duck cartoon for kids",
+    "giant footprints",
+    "big and small for toddlers",
+    "muddy puddles cartoon",
+    "baby duck story",
+    "guess who for kids",
+    "funny animal cartoon"
+   ],
+   "made_for_kids": true,
+   "ai_label": true,
+   "file": "KG-015.mp4",
+   "cover": "KG-015.jpg",
+   "subtitle_file": "KG-015.srt",
+   "bytes": 13481925,
+   "sha256": "05ae130bfa2f711203908ec124f5e3ceb08bdfbf0b9e6a3f2c95d7de3cc88fae",
+   "cover_bytes": 268957,
+   "cover_sha256": "73bacbbf03d4ba4c2254179f2b41c447eac2179c5b6d56e4669ec0b3b785cfd2",
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  },
+  {
+   "id": "KG-016",
+   "slot": "short2",
+   "format": "Krishi Logic",
+   "troublemaker": "Krishi, with secret help from Mama",
+   "structure": "a silly wrong guess that comes true overnight",
+   "ending_type": "viewers know something Papa and Mama do not",
+   "setting": "sunny balcony with a bare little tree, day to night to morning",
+   "title": "Krishi Plants a Sock",
+   "youtube": false,
+   "duration_seconds": 25.9,
+   "highlighted_words": [
+    "sock",
+    "grew",
+    "remote"
+   ],
+   "instagram_caption": "We finally know where the TV remote goes. 📺\n\nPlant one sock, water it, wait all day. Toddler science says you get a sock tree.\nMama did the laundry. Papa is still searching the sofa. This is preschool logic at its very best.",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#ToddlerLogic",
+    "#MomLife",
+    "#LostRemote",
+    "#CartoonForToddlers"
+   ],
+   "first_comment": "What would your toddler plant to get more of it? 🌱",
+   "made_for_kids": true,
+   "ai_label": true,
+   "file": "KG-016.mp4",
+   "cover": "KG-016.jpg",
+   "subtitle_file": "KG-016.srt",
+   "bytes": 11103517,
+   "sha256": "2426629935ad1b3adc8ab4a91fd5febd02561e30c267b5be8f26140c44e02e5a",
+   "cover_bytes": 321059,
+   "cover_sha256": "b4e30191839fd2465774a4396c3384dea8fcf04cf2fa8d6eb1d71f3d1359d0ab",
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  }
+ ]
+}
