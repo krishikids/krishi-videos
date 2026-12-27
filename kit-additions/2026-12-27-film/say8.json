@@ -1,0 +1,38 @@
+{
+"p|Mmm... cookie...": {
+"say": "Mmm, cookie.",
+"speed": 0.75
+},
+"p|Mmm... five more minutes...": {
+"say": "Mmm, five more minutes.",
+"speed": 0.8
+},
+"k|Oh no...": {
+"say": "Oh no.",
+"speed": 0.8
+},
+"k|I am not sleepy...": {
+"say": "I am not sleepy.",
+"speed": 0.75
+},
+"k|One book, two books, three books...": {
+"say": "One book, two books, three books.",
+"speed": 0.85
+},
+"k|Five, four, three, two, one... go!": {
+"say": "Five, four, three, two, one, go!",
+"speed": 0.8
+},
+"m|Last cookie.": {
+"speed": 0.75
+},
+"p|Last cookie.": {
+"speed": 0.75
+},
+"k|No, Mama. We need something BIG!": {
+"say": "No, Mama. We need something big!"
+},
+"k|Roll, tumble, fly, blow, tickle!": {
+"speed": 0.8
+}
+}

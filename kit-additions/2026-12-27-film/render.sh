@@ -1,0 +1,2 @@
+cd /home/claude/w; for pass in 1 2 3; do export NODE_PATH=$(npm root -g) CUES=cues8.json TALK=talk8.json
+for a in $(seq 0 1000 14789); do z=$((a+1000)); o=seg/p_$(printf %05d $a).mp4; [ -s $o ] || { FROM=$a TO=$z node r8.cjs full seg/tmp.mp4 | grep -E 'ERR|C |BAD|THROW' ; n=$(ffprobe -v error -count_packets -show_entries stream=nb_read_packets -of csv=p=0 seg/tmp.mp4); w=$(( z>14790 ? 14790-a : 1000 )); [ "$n" = "$w" ] && mv seg/tmp.mp4 $o && echo ok $a $(date +%T); }; done; done; echo DONE

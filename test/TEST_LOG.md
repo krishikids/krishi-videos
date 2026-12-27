@@ -2,6 +2,17 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2026-12-27 film (KR-LF-008)
+
+### KR-LF-008 – "The Wake-Up Machine" – long film, 8:13 – YouTube
+Story type: D making something together · Troublemaker: Papa's deep sleep · Structure: countdown to an event · Ending: a joke that returns ("Last cookie" – "Mine!").
+Premise: Krishi and her friends build a chain-reaction machine to wake Papa before the funfair bus comes at eight; Mama needs only two words.
+Ideas considered:
+1. The Wake-Up Machine (D): five friends each build one part of a machine. CHOSEN: a first machine story, a clear clock, five action words to say and do, and a joke parents know well that can come back at the end.
+2. Papa Does Everything Today (A): Papa takes over Mama's day. Strong, but close to the short "It Is So Quiet Today" made this morning (Papa at home while the house changes behind him). Kept for later.
+3. Where Does the Little River Go? (C): Krishi follows a paper boat from the garden to the sea. Pretty and calm, but a boat trip two days after The Sneezy Sea. Kept for later.
+Compared with the last 3 films: not a search (004), not mini-episodes with a taker (006), not a pretend sea or a gift ending (007).
+
 ## 2026-12-27 (KG-013, KG-014)
 
 **YouTube choice: KG-013.** Empty pyjamas sprinting along a beach are funny and clear in the first frame, the chase needs no words for ages 2-5, and running clothes are a new idea for the channel. KG-014 has the stronger parent joke, so it suits Instagram.

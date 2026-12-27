@@ -2,6 +2,17 @@
 
 Newest first. Long films are numbered KR-LF-003 onwards in this repository (KR-LF-001 and KR-LF-002 were made before 21 December 2026 and are not stored here); never reuse a number. Files live in `films/YYYY-MM-DD/`.
 
+## KR-LF-008 – The Wake-Up Machine
+- Date: 2026-12-27 (Sunday) · Length: 8:13 (493.0 s) · 1920 × 1080, H.264 + AAC, -14 LUFS · English subtitles in the picture and as an SRT file
+- Story type: D making something together · Troublemaker: Papa's very deep sleep (he is dreaming of a runaway cookie) · Structure: countdown to an event (the funfair bus comes at eight) · Ending: a joke that returns · Setting: the family house from room to room, then a funfair
+- Premise: the funfair bus comes at eight and sleeping Papa holds the tickets. Pots, pans and a jumping Chiku do not wake him, so Krishi and her friends plan a wake-up machine: a ball will roll, books will tumble, a banana will fly, Gullu will blow and Bip will tickle. Puppy's tail knocks the books down, Chiku eats the banana (a slipper flies instead) and Gullu blows far too hard. The first try stops at a gap; Puppy brings one little book that is just right. The big run works perfectly, and Papa says "five more minutes". Mama whispers "Last cookie", and he shoots up: "Mine!" On the bus everybody else falls asleep, so Papa whispers "Last cookie": "MINE!" On the big wheel they share the cookie, Papa dozes off again, and Krishi asks us not to say that word.
+- Join-in: "Roll, tumble, fly, blow, tickle!" with movements, and the countdown from five. Krishi signature tune twice: Papa wakes up, and the big wheel.
+- Krishi look and outfit: pigtails; new 'cog' outfit (bright pink tee with a yellow cog and yellow collar, indigo shorts)
+- Cast: Krishi, Papa, Mama, the cream puppy, Gullu, Chiku, Bip; narrator. No new characters.
+- Music: four new original tunes in 26 cues made in code (pots-and-pans polka, sleepy waltz, cool plan, steel pan, machine race that grows part by part, fairground organ and more)
+- Files: [film](films/2026-12-27/KR-LF-008.mp4) · [subtitles](films/2026-12-27/KR-LF-008.srt) · [thumbnail](films/2026-12-27/KR-LF-008-thumbnail.jpg) · [YouTube text](films/2026-12-27/KR-LF-008-youtube.txt) · [film.json](films/2026-12-27/film.json) · code in [kit-additions/2026-12-27-film](kit-additions/2026-12-27-film)
+- Status: saved here; scheduling on YouTube through Metricool follows
+
 ## KR-LF-007 – The Sneezy Sea
 - Date: 2026-12-25 (Friday, run by hand) · Length: 8:24 (503.6 s) · 1920 × 1080, H.264 + AAC, -14 LUFS
 - Story type: F imagination story · Troublemaker: Mama's sneezes (she has a cold) · Structure: one continuous adventure, each sneeze causes the next problem · Ending: a gift for someone and a warm family moment · Setting: the living room as a blanket-and-paper sea
@@ -46,4 +57,4 @@ Newest first. Long films are numbered KR-LF-003 onwards in this repository (KR-L
 - Files: [film](films/2026-12-22/KR-LF-003.mp4) · [thumbnail](films/2026-12-22/KR-LF-003-thumbnail.jpg) · [YouTube text](films/2026-12-22/KR-LF-003-youtube.txt) · code in [kit-additions/2026-12-22-film](kit-additions/2026-12-22-film)
 - Status: waiting for the owner's review. Not uploaded to YouTube.
 
-Next number: KR-LF-008.
+Next number: KR-LF-009.
