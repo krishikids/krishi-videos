@@ -48,5 +48,7 @@
   "thumbnail": "KR-LF-008-thumbnail.jpg",
   "quality_passed": true,
   "subtitles_checked": true,
-  "scheduled": false
+  "scheduled": true,
+  "youtube_time": "2026-12-27 18:22 Asia/Kolkata",
+  "metricool_post_id": 487662874
 }

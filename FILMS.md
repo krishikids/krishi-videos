@@ -11,7 +11,7 @@ Newest first. Long films are numbered KR-LF-003 onwards in this repository (KR-L
 - Cast: Krishi, Papa, Mama, the cream puppy, Gullu, Chiku, Bip; narrator. No new characters.
 - Music: four new original tunes in 26 cues made in code (pots-and-pans polka, sleepy waltz, cool plan, steel pan, machine race that grows part by part, fairground organ and more)
 - Files: [film](films/2026-12-27/KR-LF-008.mp4) · [subtitles](films/2026-12-27/KR-LF-008.srt) · [thumbnail](films/2026-12-27/KR-LF-008-thumbnail.jpg) · [YouTube text](films/2026-12-27/KR-LF-008-youtube.txt) · [film.json](films/2026-12-27/film.json) · code in [kit-additions/2026-12-27-film](kit-additions/2026-12-27-film)
-- Status: saved here; scheduling on YouTube through Metricool follows
+- Status: scheduled on YouTube through Metricool for 2026-12-27 18:22 India time (public, Made for Kids, AI label on). Not yet published.
 
 ## KR-LF-007 – The Sneezy Sea
 - Date: 2026-12-25 (Friday, run by hand) · Length: 8:24 (503.6 s) · 1920 × 1080, H.264 + AAC, -14 LUFS
