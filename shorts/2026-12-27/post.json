@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "youtube_choice": "KG-013",
- "scheduled": false,
+ "scheduled": true,
  "videos": [
   {
    "id": "KG-013",
@@ -51,7 +51,7 @@
    "cover_sha256": "62009c46c5a92aa20463f6aefda57ea78a9a756dc9f1a56f96f00675650e1181",
    "quality_passed": true,
    "captions_checked": true,
-   "scheduled": false
+   "scheduled": true
   },
   {
    "id": "KG-014",
@@ -89,7 +89,7 @@
    "cover_sha256": "72e5653f2f47ec60d68a8973608ddd57e0f13a941420d64f17eb49fea69ea756",
    "quality_passed": true,
    "captions_checked": true,
-   "scheduled": false
+   "scheduled": true
   }
  ]
 }
