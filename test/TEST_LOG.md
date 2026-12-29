@@ -2,6 +2,38 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2026-12-29 (KG-017, KG-018)
+
+New from today: the owner's rules of 28 December (sentence to send first, odd first frame, second joke after the reveal) and the first episode of the Cookie series.
+
+**YouTube choice: KG-018.** Cookie day: Bite 1 goes on YouTube whatever other videos have reached. The winners queue starts tomorrow with KG-010.
+
+### KG-018 – Cookie series, Bite 1 of 10 – "The Walking Armchair" – 25.8 s – Instagram and YouTube
+Hiding place: under the patchwork blanket as an armchair, living room · Found by: Papa, by sitting on her · Troublemaker: Mama · Structure: a chain (stared at, fed, sat on, uncovered) · Ending: running joke returns.
+Sentence to send: "This is me, asking for five quiet minutes and one cookie."
+Premise: an armchair with bare feet tiptoes past Krishi, refuses a banana and says "Oof!" when Papa sits down.
+Versions considered:
+1. Mama is the chair herself, and it stands up with Papa on it. CHOSEN: the biggest picture, clear without sound, and Papa finds her without meaning to.
+2. A real armchair with Mama hiding behind it and pushing. Weaker: the feet are not a surprise.
+3. The chair follows Krishi each time she turns round. Funny, but slower, and close to a monster game.
+Openings considered:
+1. The chair already on tiptoe, Krishi frozen beside it. CHOSEN: strange, moving and readable in one frame.
+2. Close-up of bare feet under a blanket. Strong, but it could be anything.
+3. Papa sitting down first. Gives the chair away too early.
+
+### KG-017 – Papa comedy – "The Nap Time Escape" – 24.6 s – Instagram
+Troublemaker: a squeaky duck, and Krishi who is not asleep · Structure: a secret mission that seems to work, one big surprise · Ending: twist, the roles swap.
+Sentence to send: "This is you trying to leave the room after she finally falls asleep."
+Premise: Papa escapes from nap time with Krishi and Puppy tiptoeing behind him. "I did it!" "We did it!" Then Papa sleeps and Krishi steps on the duck.
+Ideas considered:
+1. The nap time escape. CHOSEN: every parent has done it, children see Krishi behind Papa before he does, and the last frame mirrors the first.
+2. Papa "just resting his eyes" while Krishi turns him into a shop. Very funny, but Papa asleep was the subject of the film on 27 December. Kept for later.
+3. Papa's shoes walk past by themselves. Too close to today's walking chair.
+Openings considered:
+1. Papa wobbling on one leg on a squashed duck, SQUEAK. CHOSEN: problem, sound and movement at once.
+2. Papa's hand sliding slowly out of Krishi's. Sweet, but quiet; used as the second scene.
+3. Papa closing a book at bedtime. Ordinary.
+
 ## 2026-12-28 (KG-015, KG-016)
 
 **YouTube choice: KG-015.** A footprint bigger than Krishi explains itself in the first frame, big and small is easy for ages 2-5, and the duckling reveal needs no words. KG-016 has the stronger joke for parents (the lost remote), so it suits Instagram.

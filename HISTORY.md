@@ -2,6 +2,18 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-018 – Why Does This Chair Have Feet? (Cookie series, Bite 1 of 10)
+- Date: 2026-12-29 (Tuesday) · Slot: short2 · Format: Mama comedy · Series: Will Mama Ever Finish This Cookie? · Bite: 1 · Hiding place: under the blanket as an armchair, living room · Found by: Papa · Troublemaker: Mama · Structure: a chain (stared at, fed, sat on, uncovered) · Ending: running joke returns · Length: 25.8 s · Networks: Instagram, YouTube
+- Premise: an armchair under the patchwork blanket tiptoes on bare feet. Krishi feeds it a banana and a hand pushes it out; Papa sits down: "Oof!" The chair stands up, the blanket slides off Mama and her cookie, one bite gone. Then the sofa tiptoes away.
+- Look: pigtails, new 'melon' outfit (watermelon-pink tee with seeds, green shorts) · Cast: Krishi, Mama, Papa, the cream puppy · Setting: mint living room, orange sofa, pink curtains · Music: original 'chairwaltz', 138 bpm
+- Hashtags (Instagram): #KrishiKids #MumHumour #FamilyCartoon #CartoonSeries
+
+## KG-017 – The Nap Time Escape
+- Date: 2026-12-29 (Tuesday) · Slot: short1 · Format: Papa comedy · Troublemaker: a squeaky duck, and Krishi who is not asleep · Structure: a secret mission that seems to work, one big surprise · Ending: twist, the roles swap · Length: 24.6 s · Networks: Instagram
+- Premise: Papa leaves the room of sleeping Krishi: a squeaky duck, a hand that holds on, Teddy as a stand-in. Krishi and Puppy tiptoe right behind him: "I did it!" "We did it!" Later Papa sleeps in the little bed, and Krishi steps on the duck.
+- Look: bob, new 'moonpj' outfit (cream pyjama tee with blue moons, coral shorts) · Cast: Krishi, Papa, the cream puppy · Setting: blue nursery in the evening, peach hallway · Music: original 'napsneak', 104 bpm
+- Hashtags (Instagram): #KrishiKids #NapTime #ToddlerSleep #DadLife #FunnyCartoon
+
 ## KG-016 – Krishi Plants a Sock
 - Date: 2026-12-28 (Monday) · Slot: short2 · Format: Krishi Logic · Troublemaker: Krishi, with secret help from Mama · Structure: a silly guess that comes true overnight · Ending: viewers know something Papa and Mama do not · Length: 25.9 s · Networks: Instagram
 - Premise: Krishi plants a sock to grow more socks. At night Mama has no room on the washing line and hangs the socks on the bare little tree. "It grew!" Then Papa cannot find the TV remote: Krishi is watering it, and Puppy brings a slipper.
