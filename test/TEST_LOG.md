@@ -6,7 +6,7 @@ Newest first. From 25 December 2026: two shorts a day in two different, changing
 
 New from today: the owner's rules of 28 December (sentence to send first, odd first frame, second joke after the reveal) and the first episode of the Cookie series.
 
-**YouTube choice: KG-018.** Cookie day: Bite 1 goes on YouTube whatever other videos have reached. The winners queue starts tomorrow with KG-010.
+**YouTube choice: KG-018.** Cookie day: Bite 1 goes on YouTube whatever other videos have reached. The winners queue starts tomorrow with KG-010. Reels with 1,000 or more Instagram views not yet on YouTube (29 December, early morning): KG-010 (11,418), KG-012 (3,474), KG-016 (1,894), KG-013 (1,443). KG-016 is new and joins after the approved queue.
 
 ### KG-018 – Cookie series, Bite 1 of 10 – "The Walking Armchair" – 25.8 s – Instagram and YouTube
 Hiding place: under the patchwork blanket as an armchair, living room · Found by: Papa, by sitting on her · Troublemaker: Mama · Structure: a chain (stared at, fed, sat on, uncovered) · Ending: running joke returns.
