@@ -2,6 +2,37 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2026-12-30 (KG-019, KG-020)
+
+**YouTube choice: KG-010** (made 25 December). A free day, so the first video in the approved winners queue: 11,681 Instagram views, 17.2% skipped, never on YouTube.
+Reels with 1,000 or more Instagram views not yet on YouTube (30 December, early morning): KG-010 (11,681, today), KG-012 (3,529, queue), KG-016 (2,439, after the queue), KG-017 (1,990, after the queue), KG-013 (1,448, queue; its first upload failed). KG-014 is in the approved queue with 798 views.
+
+### KG-019 – Who Took It? – "Who Took Mama's Phone?" – 25.1 s – Instagram
+Troublemaker: nobody at all, the phone is in her hand · Structure: the answer is in plain sight from 5 s and everyone waits for one person to notice · Ending: smooth loop.
+Sentence to send: "This is you, looking for your phone with your phone."
+Premise: Mama searches the kitchen with a very bright light. The light is her phone. Papa calls it, it rings in her hand, and she answers: "I cannot talk. I lost my phone!"
+Ideas considered:
+1. Mama searches for her phone with its own torch. CHOSEN: true for every parent, small children see the answer first and shout it, and answering the phone is a fresh second joke.
+2. Krishi's other shoe is missing; both are on one foot. Cute, but small on screen.
+3. A glow moves round the dark house at night: it is Papa at the fridge. Too close to Mama's hidden cookie.
+Openings considered:
+1. Pots fly out of a cupboard, two boots kick, a light waves, Krishi under a colander. CHOSEN: noise, movement and a question at once.
+2. The light shining in Krishi's face like a police lamp. Used as the second scene.
+3. Mama patting her pockets. Ordinary.
+
+### KG-020 – Papa comedy – "One Trip!" – 24.8 s – Instagram
+Troublemaker: Papa's pride · Structure: a heavy load that gets harder at every step · Ending: sweet family moment, then one last joke.
+Sentence to send: "This is you, refusing to make a second trip to the car."
+Premise: Papa carries all the shopping at once, rings the bell with his face and gets stuck in the door. The milk is missing, but Krishi has been hugging it since the first frame. He is sitting on the eggs.
+Ideas considered:
+1. All the bags in one trip. CHOSEN: a big picture that needs no words, and a clue in frame one that rewards a second look.
+2. "I know the way": Papa leads the family in a circle back to their own door. Very good; kept for "Papa Says It Is Easy".
+3. Papa tries to open a crisp packet without the children hearing. Depends on sound and is close to the Cookie series.
+Openings considered:
+1. Papa swaying under the load with a pineapple on his head. CHOSEN: strange, moving and clear at once.
+2. A row of bags with two feet. Too close to the walking armchair.
+3. Papa looking into a full car boot. Slow.
+
 ## 2026-12-29 (KG-017, KG-018)
 
 New from today: the owner's rules of 28 December (sentence to send first, odd first frame, second joke after the reveal) and the first episode of the Cookie series.

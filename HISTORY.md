@@ -2,6 +2,18 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-020 – One Trip!
+- Date: 2026-12-30 (Wednesday) · Slot: short2 · Format: Papa comedy · Troublemaker: Papa's pride · Structure: a heavy load that gets harder at every step · Ending: sweet family moment, then one last joke · Length: 24.8 s · Networks: Instagram
+- Premise: Papa carries all the shopping from the car in one go, rings the bell with his face and gets stuck in the door. "Where is the milk?" Krishi has hugged it since the first frame. A hug with very long arms, then: "And the eggs?" He is sitting on them. "One more trip."
+- Look: pigtails, new 'zigzag' outfit (navy tee with yellow zigzags, coral shorts) · Cast: Krishi, Papa, Mama, the cream puppy · Setting: golden evening street, cream house, lilac hallway · Music: original 'heavyho', 100 bpm
+- Hashtags (Instagram): #KrishiKids #OneTrip #DadHumour #GroceryDay #FunnyFamilyCartoon
+
+## KG-019 – Who Took Mama's Phone?
+- Date: 2026-12-30 (Wednesday) · Slot: short1 · Format: Who Took It? · Troublemaker: nobody at all, it was in her hand · Structure: the answer is in plain sight and everyone waits for one person to notice · Ending: smooth loop · Length: 25.1 s · Networks: Instagram
+- Premise: pots fly out of a cupboard while Mama hunts for her phone with a bright light: the phone itself. "Mama, your hand!" "Yes, I washed it!" Papa calls, it rings in her hand, and she answers: "I cannot talk. I lost my phone!" "Good luck!" Back into the cupboard.
+- Look: bob, new 'kiwi' outfit (lime tee with kiwi slices, cobalt shorts) · Cast: Krishi, Mama, Papa, the cream puppy · Setting: pink kitchen, cream cupboards, violet checked floor · Music: original 'panrumba', 126 bpm
+- Hashtags (Instagram): #KrishiKids #MumBrain #LostPhone #ToddlerCartoon
+
 ## KG-018 – Why Does This Chair Have Feet? (Cookie series, Bite 1 of 10)
 - Date: 2026-12-29 (Tuesday) · Slot: short2 · Format: Mama comedy · Series: Will Mama Ever Finish This Cookie? · Bite: 1 · Hiding place: under the blanket as an armchair, living room · Found by: Papa · Troublemaker: Mama · Structure: a chain (stared at, fed, sat on, uncovered) · Ending: running joke returns · Length: 25.8 s · Networks: Instagram, YouTube
 - Premise: an armchair under the patchwork blanket tiptoes on bare feet. Krishi feeds it a banana and a hand pushes it out; Papa sits down: "Oof!" The chair stands up, the blanket slides off Mama and her cookie, one bite gone. Then the sofa tiptoes away.
@@ -129,4 +141,4 @@ Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files li
 - Music: new original 'savanna' style (balafon riff, udu pot drum, shaker, whistle), 104 bpm
 - Hashtags: #Krishi #AnimalFactsForKids #ElephantFacts #PreschoolLearning #KidsCartoon
 
-Next number: KG-015.
+Next number: KG-021.

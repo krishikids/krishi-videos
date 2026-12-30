@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-30",
+ "scheduled": false,
+ "youtube_today": {
+  "id": "KG-010",
+  "address": "https://raw.githubusercontent.com/krishikids/krishi-videos/main/shorts/2026-12-25/KG-010.mp4",
+  "title": "What Is Under the Blanket? | Krishi",
+  "text": "A patchwork lump is creeping across the living room, and Krishi is sure it is a giant turtle. She offers it a leaf. It would rather have a cookie.\nA short, silly guessing story for ages 2 to 5, with a joke for the grown-ups.\nParents, subscribe for more funny family stories with Krishi.\n\n#KrishiKids #FunnyCartoon #FamilyComedy",
+  "tags": [
+   "Krishi",
+   "Krishi Kids",
+   "what is it guessing game",
+   "funny cartoon for toddlers",
+   "family cartoon",
+   "blanket cartoon",
+   "turtle cartoon",
+   "mama and daughter cartoon",
+   "preschool cartoon"
+  ],
+  "reason": "First in the approved winners queue (section 5C): the best reel so far, 11,681 Instagram views and 17.2% skipped, never posted on YouTube."
+ },
+ "videos": [
+  {
+   "id": "KG-019",
+   "slot": "short1",
+   "format": "Mystery: Who Took It?",
+   "series": "Who Took It?",
+   "bite_number": null,
+   "troublemaker": "nobody at all: the phone was in her hand",
+   "structure": "the answer is in plain sight from 5 seconds, and everyone waits for one person to notice",
+   "ending_type": "smooth loop",
+   "setting": "pink kitchen with cream cupboards and a violet checked floor",
+   "title": "Who Took Mama's Phone?",
+   "sentence_to_send": "This is you, looking for your phone with your phone.",
+   "checks": {
+    "a_first_frame": "yes: pots are flying out of a cupboard, two boots are kicking and a bright light is waving, with Krishi under a colander",
+    "b_new_turn_5_6s": "yes: at 5.4 s we see that the bright light is the lost phone",
+    "c_reveal_and_second_joke": "yes: the phone rings in her hand at 15.1 s and everyone sees it by 15.5 s; then she answers it: \"I cannot talk. I lost my phone!\"",
+    "d_would_send": "yes",
+    "e_poses": "yes: arms up once (There it is!); also startled under the colander, squinting at the light, pointing and hopping, hands on hips to the viewer, palms out, hand on forehead",
+    "f_large_enough": "yes",
+    "g_cookie": "not a Cookie episode"
+   },
+   "youtube": false,
+   "duration_seconds": 25.1,
+   "highlighted_words": [
+    "phone?",
+    "hand!"
+   ],
+   "instagram_caption": "Nobody took it. Nobody has ever taken it. And yet every pot in the kitchen must come out. 📱\n\nMama questions the whole family with a very bright light. Krishi can see the problem from here.\nA funny family cartoon for toddlers, who will be shouting the answer long before Mama gets there.",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#MumBrain",
+    "#LostPhone",
+    "#ToddlerCartoon"
+   ],
+   "first_comment": "How many seconds until your little one shouted the answer? 😄",
+   "file": "KG-019.mp4",
+   "cover": "KG-019.jpg",
+   "subtitle_file": "KG-019.srt",
+   "bytes": 11323364,
+   "sha256": "f98edb1cb88dc2993dc9f2908eb0cfcf59c2726950361e8b1549c9a9574a407d",
+   "cover_bytes": 294213,
+   "cover_sha256": "48b90ebd8f3654ab95813a5ccc8b1d54ad756cb5d2acffbeadb67534d1811ad2",
+   "made_for_kids": true,
+   "ai_label": true,
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  },
+  {
+   "id": "KG-020",
+   "slot": "short2",
+   "format": "Papa comedy",
+   "series": null,
+   "bite_number": null,
+   "troublemaker": "Papa's pride",
+   "structure": "a heavy load that gets harder at every step",
+   "ending_type": "sweet family moment, then one last joke",
+   "setting": "golden evening street and front door, then a lilac hallway",
+   "title": "One Trip!",
+   "sentence_to_send": "This is you, refusing to make a second trip to the car.",
+   "checks": {
+    "a_first_frame": "yes: Papa is already swaying under a pile of shopping with a pineapple on his head, and Krishi stares, hugging the milk",
+    "b_new_turn_5_6s": "yes: a closed door, a bell and no free hand (5.6 s)",
+    "c_reveal_and_second_joke": "yes: Krishi lifts the milk she has carried since frame one at 16.4 s; then the eggs, under Papa",
+    "d_would_send": "yes",
+    "e_poses": "yes: arms up not used; also hugging the milk, startled lean back, hopping at the window, one arm lifting the milk, hugged, leaning in to look down",
+    "f_large_enough": "yes",
+    "g_cookie": "not a Cookie episode"
+   },
+   "youtube": false,
+   "duration_seconds": 24.8,
+   "highlighted_words": [
+    "one",
+    "milk?"
+   ],
+   "instagram_caption": "A second trip to the car? Papa has two arms, a neck and a perfectly good head. 🍍\n\nThe doorbell needs a finger. The door needs to be wider. And Mama has one small question about the shopping.\nLook at what Krishi is holding in the very first second.\nIf your family also does this, stay with us: there is a new silly story here tomorrow morning.",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#OneTrip",
+    "#DadHumour",
+    "#GroceryDay",
+    "#FunnyFamilyCartoon"
+   ],
+   "first_comment": "What is the one thing that always gets forgotten at the shop? 🥛",
+   "file": "KG-020.mp4",
+   "cover": "KG-020.jpg",
+   "subtitle_file": "KG-020.srt",
+   "bytes": 12773323,
+   "sha256": "38b6424d9646ab3863a46557acb09ef4fd7228a995fe104e77b4977b6d7047f9",
+   "cover_bytes": 324741,
+   "cover_sha256": "11ca94038b6a457842a901e9d2aef57ea254a59d25ba98d0068a3af5778643d1",
+   "made_for_kids": true,
+   "ai_label": true,
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  }
+ ],
+ "schedule": {
+  "KG-019": [
+   "Instagram 10:07"
+  ],
+  "KG-010": [
+   "YouTube 16:07"
+  ],
+  "KG-020": [
+   "Instagram 18:12"
+  ]
+ }
+}
