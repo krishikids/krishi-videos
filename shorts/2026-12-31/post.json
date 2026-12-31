@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-31",
+ "scheduled": false,
+ "youtube_today": {
+  "id": "KG-012",
+  "address": "https://raw.githubusercontent.com/krishikids/krishi-videos/main/shorts/2026-12-26/KG-012.mp4",
+  "title": "Freeze! Who Moves First? | Krishi",
+  "text": "The music stops and nobody may move! A butterfly lands on Papa, a ball rolls past Puppy, and Mama stands perfectly still behind her tower of towels.\nPlay along at home: freeze when Krishi freezes, and guess who will win.\nParents, subscribe for more short family comedies with Krishi.\n\n#KrishiKids #FreezeDance #CartoonForKids",
+  "tags": [
+   "Krishi",
+   "Krishi Kids",
+   "freeze dance for kids",
+   "freeze game cartoon",
+   "musical statues",
+   "funny cartoon for toddlers",
+   "family comedy cartoon",
+   "dance game for preschoolers",
+   "mama cartoon"
+  ],
+  "reason": "Next in the approved winners queue (section 5C) after KG-010, which went live on 30 December: 3,538 Instagram views, 20.5% skipped, never on YouTube."
+ },
+ "videos": [
+  {
+   "id": "KG-021",
+   "slot": "short1",
+   "format": "Mama comedy",
+   "series": null,
+   "bite_number": null,
+   "troublemaker": "Mama, who thinks she is alone",
+   "structure": "an audience grows behind her back, and viewers see it first",
+   "ending_type": "running joke returns (the excuse \"only cleaning\" becomes a family band)",
+   "setting": "coral living room that turns into a violet concert stage in her imagination",
+   "title": "Mama's Secret Concert",
+   "sentence_to_send": "This is you when you think nobody is home.",
+   "checks": {
+    "a_first_frame": "yes: Mama is in mid-air with a broom for a guitar and a tea towel for a cape, and Puppy is blown back on the sofa",
+    "b_new_turn_5_6s": "yes: at 5.4 s her \"biggest fan\" is a real floor fan, and by 5.9 s Krishi is at the open door behind her",
+    "c_reveal_and_second_joke": "yes: at 15.0 s the lights go on and the whole sofa is cheering; then \"I was only cleaning!\" and Papa brings his own mop",
+    "d_would_send": "yes",
+    "e_poses": "yes: arms up once (We want more!); also startled at the door, beckoning, clapping, one arm raised, tilted stare, playing a duster like a guitar",
+    "f_large_enough": "yes",
+    "g_cookie": "not a Cookie episode"
+   },
+   "highlighted_words": [
+    "fan!",
+    "more,"
+   ],
+   "instagram_caption": "Every house has a rock star. She only performs when the house is empty. 🎸\n\nOne broom, one tea towel and one very big fan. Mama has no idea the sofa is filling up behind her.\nA funny family cartoon for toddlers, and for anyone who has ever sung to a kitchen tool.\nWe make a new little comedy every day, so there will be another one with your coffee tomorrow.",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#MumLife",
+    "#KitchenDanceParty",
+    "#FunnyFamilyCartoon"
+   ],
+   "first_comment": "What is your secret concert song? 🎤",
+   "youtube": false,
+   "duration_seconds": 25.6,
+   "file": "KG-021.mp4",
+   "cover": "KG-021.jpg",
+   "subtitle_file": "KG-021.srt",
+   "bytes": 15752711,
+   "sha256": "44b94c61d9b2ea39468fca5419de1ba2c6e85f0ec7ca2df25021b701b3999b60",
+   "cover_bytes": 259866,
+   "cover_sha256": "e9dd2f1ac4bd765918f2a71865be06e4b20c529d9fb42a970563bf36aff17b19",
+   "made_for_kids": true,
+   "ai_label": true,
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  },
+  {
+   "id": "KG-022",
+   "slot": "short2",
+   "format": "Krishi Logic",
+   "series": null,
+   "bite_number": null,
+   "troublemaker": "Papa's sleeping foot, and Krishi who takes him at his word",
+   "structure": "a figure of speech taken literally, and everybody plays along",
+   "ending_type": "twist: the same joke comes back bigger",
+   "setting": "mint playroom at sunset with a blue rug",
+   "title": "Quiet! The Foot Is Asleep!",
+   "sentence_to_send": "This is you, after five minutes on the playroom floor.",
+   "checks": {
+    "a_first_frame": "yes: a giant bare foot in a nightcap is tucked into a doll's bed, Krishi lunges and stops Puppy in mid-jump",
+    "b_new_turn_5_6s": "yes: at 5.3 s Krishi reads the foot a bedtime story about a sock",
+    "c_reveal_and_second_joke": "yes: the foot wakes up at 15.8 s and Papa hops round with the bed on it; then \"My bottom is asleep!\" and a bigger hat",
+    "d_would_send": "yes",
+    "e_poses": "yes: arms up once (the foot is awake); also stopping Puppy, reading, cross with one palm up, arms wide to protect the bed, watching the toes, hugging the nightcap, holding up the hat",
+    "f_large_enough": "yes",
+    "g_cookie": "not a Cookie episode"
+   },
+   "highlighted_words": [
+    "asleep!",
+    "bottom"
+   ],
+   "instagram_caption": "Sit on the playroom floor for five minutes and see which part of you gets up again. 🦶\n\nPapa said his foot was asleep. Krishi found it a bed, a nightcap and a bedtime story.\nToddler logic at its kindest, in one short cartoon for kids aged 2 to 5.",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#ToddlerLogic",
+    "#DadLife",
+    "#PlaytimeWithKids",
+    "#BedtimeFun"
+   ],
+   "first_comment": "Which part of you falls asleep first on the playroom floor? 😴",
+   "youtube": false,
+   "duration_seconds": 25.1,
+   "file": "KG-022.mp4",
+   "cover": "KG-022.jpg",
+   "subtitle_file": "KG-022.srt",
+   "bytes": 11718376,
+   "sha256": "f6ee131fe4ed4b15172ec24269c4ae1e4fa39e16feba9e38f1f6232717ce3b80",
+   "cover_bytes": 266782,
+   "cover_sha256": "12fd6402158298c55b2b52eee3190eccb0a10c46bf57212b7691ee4f8e6b169d",
+   "made_for_kids": true,
+   "ai_label": true,
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  }
+ ],
+ "schedule": {
+  "KG-021": [
+   "Instagram 10:07"
+  ],
+  "KG-012": [
+   "YouTube 16:07"
+  ],
+  "KG-022": [
+   "Instagram 18:12"
+  ]
+ }
+}

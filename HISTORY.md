@@ -2,6 +2,18 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-022 – Quiet! The Foot Is Asleep!
+- Date: 2026-12-31 (Thursday) · Slot: short2 · Format: Krishi Logic · Troublemaker: Papa's sleeping foot, and Krishi who takes him at his word · Structure: a figure of speech taken literally, everybody plays along · Ending: twist, the joke gets bigger · Length: 25.1 s · Networks: Instagram
+- Premise: Papa's foot fell asleep on the playroom floor, so Krishi gave it a doll's bed, a nightcap and a story about a sock. "Can I have it back?" "Not yet, Papa!" Dinner is called, the toes twitch, the foot wakes up tingling. "My bottom is asleep!" "We need a bigger hat!"
+- Look: bob, new 'carrot' outfit (lavender tee with carrots, leaf-green shorts) · Cast: Krishi, Papa, Mama, the cream puppy · Setting: mint playroom at sunset, blue rug · Music: original 'footlull', 112 bpm
+- Hashtags (Instagram): #KrishiKids #ToddlerLogic #DadLife #PlaytimeWithKids #BedtimeFun
+
+## KG-021 – Mama's Secret Concert
+- Date: 2026-12-31 (Thursday) · Slot: short1 · Format: Mama comedy · Troublemaker: Mama, who thinks she is alone · Structure: an audience grows behind her back · Ending: running joke returns · Length: 25.6 s · Networks: Instagram
+- Premise: a broom guitar, a tea-towel cape and a floor fan as "my biggest fan". Krishi fetches Papa, and the sofa behind Mama fills with friends and popcorn. "I cannot hear you!" "We want more, Mama!" "I was only cleaning!" "Can we clean too?" Everybody jumps with a mop.
+- Look: pigtails, new 'cherry' outfit (white tee with cherries, emerald shorts) · Cast: Krishi, Mama, Papa, Gullu, Chiku, the cream puppy · Setting: coral living room, yellow sofa, violet stage lights · Music: original 'broomrock', 132 bpm
+- Hashtags (Instagram): #KrishiKids #MumLife #KitchenDanceParty #FunnyFamilyCartoon
+
 ## KG-020 – One Trip!
 - Date: 2026-12-30 (Wednesday) · Slot: short2 · Format: Papa comedy · Troublemaker: Papa's pride · Structure: a heavy load that gets harder at every step · Ending: sweet family moment, then one last joke · Length: 24.8 s · Networks: Instagram
 - Premise: Papa carries all the shopping from the car in one go, rings the bell with his face and gets stuck in the door. "Where is the milk?" Krishi has hugged it since the first frame. A hug with very long arms, then: "And the eggs?" He is sitting on them. "One more trip."
@@ -141,4 +153,4 @@ Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files li
 - Music: new original 'savanna' style (balafon riff, udu pot drum, shaker, whistle), 104 bpm
 - Hashtags: #Krishi #AnimalFactsForKids #ElephantFacts #PreschoolLearning #KidsCartoon
 
-Next number: KG-021.
+Next number: KG-023.

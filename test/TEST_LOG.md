@@ -2,6 +2,37 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2026-12-31 (KG-021, KG-022)
+
+**YouTube choice: KG-012** (made 26 December). A free day, so the next video in the approved winners queue; KG-010 went live yesterday. 3,538 Instagram views, 20.5% skipped, never on YouTube.
+Reels with 1,000 or more Instagram views not yet on YouTube (31 December, early morning): KG-012 (3,538, today), KG-016 (2,463), KG-019 (2,231), KG-017 (2,045), KG-020 (1,504), all after the queue, and KG-013 (1,451, queue, Saturday). KG-014 is in the approved queue for Monday with 800 views.
+
+### KG-021 – Mama comedy – "Mama's Secret Concert" – 25.6 s – Instagram
+Troublemaker: Mama, who thinks she is alone · Structure: an audience grows behind her back, viewers see it first · Ending: running joke returns.
+Sentence to send: "This is you when you think nobody is home."
+Premise: Mama plays a broom guitar in a tea-towel cape and sings for her "biggest fan", the floor fan. The family fills the sofa behind her with popcorn. "I cannot hear you!" "We want more, Mama!" She sweeps very fast: "I was only cleaning!" Papa has a mop: "Can we clean too?"
+Ideas considered:
+1. The secret concert. CHOSEN: everybody has done it, one picture says it all, and children see the audience before Mama does.
+2. Nobody can open the jam jar; Mama does it with one finger, and Papa says "I loosened it". Very true, but a pull-together chain and a common joke. Kept for later.
+3. Mama rides Krishi's scooter to the shop. Bold, but only one joke.
+Openings considered:
+1. Mama in mid-air with the broom, Puppy blown back. CHOSEN: odd, loud and moving at once.
+2. Close-up of a broom used as a microphone. Used as the second scene.
+3. Mama sweeping, then checking that nobody is there. Ordinary.
+
+### KG-022 – Krishi Logic – "Quiet! The Foot Is Asleep!" – 25.1 s – Instagram
+Troublemaker: Papa's sleeping foot, and Krishi who takes him at his word · Structure: a figure of speech taken literally, everybody plays along · Ending: twist, the joke gets bigger.
+Sentence to send: "This is you, after five minutes on the playroom floor."
+Premise: Papa's foot is asleep, so Krishi puts it in a doll's bed with a nightcap and reads it a story about a sock. "Can I have it back?" "Not yet!" It wakes up tingling and Papa hops with the bed on his foot. Then: "My bottom is asleep!" "We need a bigger hat!"
+Ideas considered:
+1. The sleeping foot. CHOSEN: a very strange first picture, a phrase every family uses, and a last line that tops the reveal.
+2. "Keep an eye on the cake": Krishi sticks a big drawn eye on it, and the cake is stolen anyway. Strong. Kept for later.
+3. Papa says his phone died, and Krishi brings it soup. Good, but the phone was yesterday's joke.
+Openings considered:
+1. The giant foot in a nightcap, Krishi stopping Puppy in mid-jump. CHOSEN: nobody can say what it is and everybody wants to know.
+2. Papa trying to stand up. Clear, but ordinary.
+3. Krishi reading to something we cannot see. Slower.
+
 ## 2026-12-30 (KG-019, KG-020)
 
 **YouTube choice: KG-010** (made 25 December). A free day, so the first video in the approved winners queue: 11,681 Instagram views, 17.2% skipped, never on YouTube.
