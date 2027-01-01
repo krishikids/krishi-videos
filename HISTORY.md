@@ -2,6 +2,18 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-024 – Mama Hid in the Laundry! (Cookie series, Bite 2 of 10)
+- Date: 2027-01-01 (Friday) · Slot: short2 · Format: Mama comedy · Series: Will Mama Ever Finish This Cookie? · Bite: 2 · Hiding place: a laundry basket, laundry room · Found by: Krishi, hugging the pile · Troublemaker: Krishi, who helps too much · Structure: viewers share the secret while the hiding place grows · Ending: viewers know something the characters do not · Length: 25.6 s · Networks: Instagram, YouTube
+- Premise (the owner's playbook script): eyes between the socks, a hand, "Just one bite." Krishi piles a sock, a jumper and Papa's trousers on top: "I am helping!" Puppy smells the cookie. The pile hugs her back, Mama pops up with a sock on her head, CRUNCH. The basket next door sneezes: Papa. "Is there one for me?" Mama tiptoes off under the empty basket.
+- Look: bob, new 'bubble' outfit (emerald tee with soap bubbles, tangerine shorts) · Cast: Krishi, Mama, Papa, the cream puppy · Setting: sky-blue laundry room, yellow checked floor · Music: original 'washboard', 122 bpm
+- Hashtags (Instagram): #KrishiKids #LaundryDay #MumLife #CartoonSeries #FunnyFamilyCartoon
+
+## KG-023 – Papa Says It Is Easy: The Pop-Up Tent
+- Date: 2027-01-01 (Friday) · Slot: short1 · Format: Papa Says It Is Easy (series, episode 1) · Troublemaker: a pop-up tent · Structure: a contest between Papa and a thing, with a clue dropped on the way · Ending: smooth loop · Length: 25.1 s · Networks: Instagram
+- Premise: Papa wears the tent and says "It is easy!" It throws him in the air (his keys fall into it), rolls off with him inside, and at last is packed in its tiny bag. "Told you. Easy!" But the van is locked. "Where are my keys?" "They are in the tent!" BOING.
+- Look: pigtails, new 'toad' outfit (sunny yellow tee with red toadstools, cobalt shorts) · Cast: Krishi, Papa, the cream puppy · Setting: meadow by a lake, teal campervan · Music: original 'campkazoo', 138 bpm
+- Hashtags (Instagram): #KrishiKids #CampingWithKids #DadJokes #FunnyKidsCartoon
+
 ## KG-022 – Quiet! The Foot Is Asleep!
 - Date: 2026-12-31 (Thursday) · Slot: short2 · Format: Krishi Logic · Troublemaker: Papa's sleeping foot, and Krishi who takes him at his word · Structure: a figure of speech taken literally, everybody plays along · Ending: twist, the joke gets bigger · Length: 25.1 s · Networks: Instagram
 - Premise: Papa's foot fell asleep on the playroom floor, so Krishi gave it a doll's bed, a nightcap and a story about a sock. "Can I have it back?" "Not yet, Papa!" Dinner is called, the toes twitch, the foot wakes up tingling. "My bottom is asleep!" "We need a bigger hat!"

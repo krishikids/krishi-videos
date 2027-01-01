@@ -1,0 +1,131 @@
+{
+ "date": "2027-01-01",
+ "scheduled": false,
+ "youtube_today": {
+  "id": "KG-024",
+  "address": "https://raw.githubusercontent.com/krishikids/krishi-videos/main/shorts/2027-01-01/KG-024.mp4",
+  "title": "Mama Hid in the Laundry! Bite 2 of 10 | Krishi",
+  "text": "This is Bite 2 of 10 of \"Will Mama Ever Finish This Cookie?\" Somebody is hiding between the socks, and Krishi is being very, very helpful.\nNext bite: Tuesday, 5 January. New bites every Tuesday and Friday until 29 January.\nParents, subscribe to see where Mama hides next. Silly family fun for ages 2 to 5, with words on screen.\n\n#KrishiKids #FunnyCartoon #LaundryDay",
+  "reason": "Cookie day (Friday): Bite 2 goes on YouTube, as section 5C requires. Bite 1 went live on 29 December."
+ },
+ "videos": [
+  {
+   "id": "KG-023",
+   "slot": "short1",
+   "format": "Papa Says It Is Easy",
+   "series": "Papa Says It Is Easy",
+   "bite_number": null,
+   "playbook_idea": null,
+   "troublemaker": "a pop-up tent",
+   "structure": "a contest between Papa and a thing, with a clue dropped on the way",
+   "ending_type": "smooth loop",
+   "setting": "sunny meadow by a lake, teal campervan",
+   "title": "Papa Says It Is Easy: The Pop-Up Tent",
+   "sentence_to_send": "This is you with anything that says 'folds in seconds'.",
+   "checks": {
+    "a_first_frame": "yes: Papa is stuck inside a bouncing tent, legs running below it, while Krishi leans away with a tiny bag",
+    "b_new_turn_5_6s": "yes: Papa sits the tent flat at 4.9 s, it trembles at 6.2 s and throws him into the air at 6.7 s; his keys fall into it at 7.6 s",
+    "c_reveal_and_second_joke": "yes: the tent is in the tiny bag at 15.0 s; then the car keys are inside it, and it springs open again",
+    "d_would_send": "yes",
+    "e_poses": "yes: arms up once (15.6 s); also leaning back frozen, holding up the bag, hiding behind the picnic box, hands on hips, listening to the bag",
+    "f_large_enough": "yes",
+    "g_cookie": "not a Cookie episode"
+   },
+   "youtube": false,
+   "highlighted_words": [
+    "easy",
+    "tiny",
+    "flat",
+    "tent"
+   ],
+   "instagram_caption": "\"Folds in seconds.\" It did not say how many seconds. ⛺\n\nThe tent came out of this tiny bag, so it must go back in. Papa has a thumb up and no doubts at all.\nFirst episode of PAPA SAYS IT IS EASY, a funny cartoon for toddlers and the grown-ups who never read the instructions. More episodes are coming.\nWatch where the keys go.",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#CampingWithKids",
+    "#DadJokes",
+    "#FunnyKidsCartoon"
+   ],
+   "first_comment": "What in your house has never gone back into its bag? ⛺",
+   "file": "KG-023.mp4",
+   "cover": "KG-023.jpg",
+   "subtitle_file": "KG-023.srt",
+   "strategy_file": "KG-023-strategy.txt",
+   "bytes": 12178517,
+   "sha256": "c7210befba8a4e9bc5bb4465249dba2ccefb6547b85baf3f5d9d174d8396cfcf",
+   "cover_bytes": 203545,
+   "cover_sha256": "4cf084193e9755f93dbb28afb1cd9fc7e1e5d5e600c94880a53d528651da0458",
+   "duration_seconds": 25.1,
+   "made_for_kids": true,
+   "ai_label": true,
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  },
+  {
+   "id": "KG-024",
+   "slot": "short2",
+   "format": "Mama comedy (Cookie series)",
+   "series": "Will Mama Ever Finish This Cookie?",
+   "bite_number": 2,
+   "playbook_idea": "Mama Hid in the Laundry (owner script)",
+   "hiding_place": "in a laundry basket, under a growing mountain of clothes",
+   "found_by": "Krishi, by hugging the pile",
+   "troublemaker": "Krishi, who helps too much",
+   "structure": "the viewers share the secret while the hiding place grows",
+   "ending_type": "viewers know something the characters do not",
+   "setting": "sky-blue laundry room, yellow checked floor",
+   "title": "Mama Hid in the Laundry!",
+   "sentence_to_send": "This is me, hiding in the laundry I still have not folded.",
+   "checks": {
+    "a_first_frame": "yes: a rocking laundry basket with two wide eyes between the socks, Puppy jumping back",
+    "b_new_turn_5_6s": "yes: Krishi arrives at 4.8 s and the cookie shoots back into the clothes",
+    "c_reveal_and_second_joke": "yes: the pile hugs Krishi back at 15.7 s and Mama pops up at 17.3 s; then the basket next door sneezes and it is Papa",
+    "d_would_send": "yes",
+    "e_poses": "yes: arms up not used; calling with cupped hands, throwing clothes, hands on hips, hugging, leaning back frozen, hands at cheeks",
+    "f_large_enough": "yes",
+    "g_cookie": "yes: 2 on screen, on the cover, in the title and texts; the cookie starts with one bite missing and ends with two; the closing words are on screen for 2.1 s, clear of faces; next bite Tuesday 5 January 2027 is correct; unlike Bite 1 the viewers know the secret from the start, Krishi finds her, and the hiding place grows instead of walking"
+   },
+   "youtube": true,
+   "highlighted_words": [
+    "one",
+    "helping",
+    "loves"
+   ],
+   "instagram_caption": "The one place nobody in this family ever looks: the laundry. 🧦\n\nWILL MAMA EVER FINISH THIS COOKIE? A funny family cartoon in 10 bites. This is Bite 2.\nBite 3 is out on Tuesday, 5 January. New bites every Tuesday and Friday.\nEight bites to go: follow us and keep count with your little one.",
+   "instagram_hashtags": [
+    "#KrishiKids",
+    "#LaundryDay",
+    "#MumLife",
+    "#CartoonSeries",
+    "#FunnyFamilyCartoon"
+   ],
+   "first_comment": "Mama needs a better hiding place. Where should she go next? 🍪",
+   "youtube_title": "Mama Hid in the Laundry! Bite 2 of 10 | Krishi",
+   "youtube_description": "This is Bite 2 of 10 of \"Will Mama Ever Finish This Cookie?\" Somebody is hiding between the socks, and Krishi is being very, very helpful.\nNext bite: Tuesday, 5 January. New bites every Tuesday and Friday until 29 January.\nParents, subscribe to see where Mama hides next. Silly family fun for ages 2 to 5, with words on screen.\n\n#KrishiKids #FunnyCartoon #LaundryDay",
+   "youtube_tags": [
+    "Krishi",
+    "Krishi Kids",
+    "funny family cartoon",
+    "laundry cartoon",
+    "hide and seek cartoon",
+    "cookie cartoon for kids",
+    "mama and daughter cartoon",
+    "cartoon series for toddlers"
+   ],
+   "file": "KG-024.mp4",
+   "cover": "KG-024.jpg",
+   "subtitle_file": "KG-024.srt",
+   "strategy_file": "KG-024-strategy.txt",
+   "bytes": 10486573,
+   "sha256": "4ca8bfdf4806080413934d3d0b896e905d58e1dac893042b1b9a3d8b15450d1f",
+   "cover_bytes": 248213,
+   "cover_sha256": "6ef19247d093e598be7aa4fd38c54f37ace5bfcaee64f523913d13b3127e2443",
+   "duration_seconds": 25.6,
+   "made_for_kids": true,
+   "ai_label": true,
+   "quality_passed": true,
+   "captions_checked": true,
+   "scheduled": false
+  }
+ ]
+}

@@ -2,6 +2,39 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2027-01-01 (KG-023, KG-024)
+
+New from today: a written strategy framework before production (`KG-XXX-strategy.txt`).
+
+**YouTube choice: KG-024.** Cookie day: Bite 2 goes on YouTube whatever other videos have reached. Bite 1 went live on 29 December, so the order is right.
+Reels with 1,000 or more Instagram views not yet on YouTube (1 January, early morning): KG-016 (2,472), KG-019 (2,334), KG-017 (2,052), KG-020 (1,550), all after the queue, and KG-013 (1,456, queue, Saturday). KG-014 is in the approved queue for Monday with 806 views.
+
+### KG-023 – Papa Says It Is Easy – "The Pop-Up Tent" – 25.1 s – Instagram
+Series: Papa Says It Is Easy, episode 1 · Troublemaker: a pop-up tent · Structure: a contest between Papa and a thing, with a clue dropped on the way · Ending: smooth loop.
+Sentence to send: "This is you with anything that says 'folds in seconds'."
+Premise: the tent wears Papa, throws him, rolls away with him, and is finally packed, with the car keys inside.
+Ideas considered:
+1. The pop-up tent and its tiny bag. CHOSEN: clear without words, true for every parent, and the last picture can be the first one.
+2. "I know the way": a walk that ends at their own front door. Kept for a later episode.
+3. The duvet cover that swallows Papa. Funny, but cloth and laundry belong to Bite 2 today.
+Openings considered:
+1. Papa inside the bouncing tent, thumb up, "It is easy!" CHOSEN: picture and words disagree at once.
+2. The flat tent throwing him into the air. Used as the turn at 6.7 s.
+3. Krishi with the tiny bag. Quiet; used as the second scene.
+
+### KG-024 – Cookie series, Bite 2 of 10 – "Mama Hid in the Laundry" – 25.6 s – Instagram and YouTube
+Hiding place: a laundry basket, laundry room · Found by: Krishi, hugging the pile · Troublemaker: Krishi, who helps too much · Structure: viewers share the secret while the hiding place grows · Ending: viewers know something the characters do not.
+Sentence to send: "This is me, hiding in the laundry I still have not folded."
+Premise: the owner's playbook script, with one cookie and one bite.
+Versions considered:
+1. Viewers see Mama from the first second, Krishi buries her deeper. CHOSEN: Bite 1 was a mystery, this is a shared secret.
+2. Nobody knows who is in the basket until it hugs back. The same mystery as Bite 1.
+3. The basket slides away from every sock. A chase, and Bite 1 already walked.
+Openings considered:
+1. The rocking basket with two eyes, Puppy jumping back. CHOSEN: strange and quiet.
+2. A hand with a cookie growing out of the clothes. Used as the second scene.
+3. Krishi carrying a mountain of clothes. Ordinary.
+
 ## 2026-12-31 (KG-021, KG-022)
 
 **YouTube choice: KG-012** (made 26 December). A free day, so the next video in the approved winners queue; KG-010 went live yesterday. 3,538 Instagram views, 20.5% skipped, never on YouTube.
