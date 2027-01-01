@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "scheduled": false,
+ "scheduled": true,
  "youtube_today": {
   "id": "KG-024",
   "address": "https://raw.githubusercontent.com/krishikids/krishi-videos/main/shorts/2027-01-01/KG-024.mp4",
@@ -59,7 +59,7 @@
    "ai_label": true,
    "quality_passed": true,
    "captions_checked": true,
-   "scheduled": false
+   "scheduled": true
   },
   {
    "id": "KG-024",
@@ -125,7 +125,16 @@
    "ai_label": true,
    "quality_passed": true,
    "captions_checked": true,
-   "scheduled": false
+   "scheduled": true
   }
- ]
+ ],
+ "schedule": {
+  "KG-023": [
+   "Instagram 10:07"
+  ],
+  "KG-024": [
+   "YouTube 16:07",
+   "Instagram 18:12"
+  ]
+ }
 }
