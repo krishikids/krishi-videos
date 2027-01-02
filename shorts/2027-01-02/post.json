@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "scheduled": false,
+ "scheduled": true,
  "videos": [
   {
    "id": "KG-025",
@@ -58,7 +58,7 @@
    "quality_passed": true,
    "captions_checked": true,
    "youtube": false,
-   "scheduled": false
+   "scheduled": true
   },
   {
    "id": "KG-026",
@@ -115,7 +115,7 @@
    "quality_passed": true,
    "captions_checked": true,
    "youtube": false,
-   "scheduled": false
+   "scheduled": true
   }
  ],
  "youtube_today": {
@@ -140,7 +140,7 @@
   ],
   "made_for_kids": true,
   "ai_label": true,
-  "scheduled": false,
+  "scheduled": true,
   "reason": "Saturday is a free day: next in the approved winners queue after KG-010 and KG-012, which are both live. Its first upload on 27 December failed with a quota error and has no public address."
  }
 }
