@@ -2,6 +2,18 @@
 
 Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files live in `shorts/YYYY-MM-DD/`.
 
+## KG-026 – Who Ordered All This?
+- Date: 2027-01-02 (Saturday) · Slot: short2 · Format: mystery (Who Did It?) · Series: none · Bite: none · Troublemaker: Puppy, with Mama's phone · Structure: a whodunit with two wrong suspects and a clue in every box · Ending: the troublemaker wins · Length: 25.9 s · Networks: Instagram
+- Premise: a landslide of boxes buries Papa in the hall. "You did!" "No, you did!" Every box holds a bone. "Who likes bones?" Boop, ding dong: Puppy is shopping with one paw. One small box is different: "That one is mine," says Papa, and hides it. Boop again: the biggest bone in the world.
+- Look: bob, new 'planet' outfit (violet tee with ringed planets, aqua shorts) · Cast: Krishi, Mama, Papa, the cream puppy · Setting: sunflower-yellow hall, blue checked floor, red door · Music: original 'gumshoe', 116 bpm
+- Hashtags (Instagram): #KrishiKids #OnlineShopping #FamilyHumour #PuppyCartoon #MysteryForKids
+
+## KG-025 – You Cannot See Me!
+- Date: 2027-01-02 (Saturday) · Slot: short1 · Format: Krishi Logic · Series: none · Bite: none · Troublemaker: a tower of dirty dishes, and Papa who borrows a toddler rule · Structure: a rule that spreads from the child to the grown-up · Ending: the trickster is tricked (Mama wins) · Length: 25.6 s · Networks: Instagram (first Reel with an on-screen follow line)
+- Premise: Krishi hides in the middle of the room with her hands over her eyes. Papa looks in the teapot, a strawberry "flies", Gullu and Puppy hide behind their ears. Mama brings the dirty dishes: "Who will wash these?" Papa covers his eyes: "You cannot see me!" "Who wants ice cream?" "Found you, Papa!"
+- Look: pigtails, new 'banana' outfit (raspberry tee with bananas, violet shorts) · Cast: Krishi, Papa, Mama, Gullu, the cream puppy · Setting: leaf-green living room, terracotta floor · Music: original 'peekaboo', 120 bpm
+- Hashtags (Instagram): #KrishiKids #HideAndSeek #ToddlerLogic #WashingUp
+
 ## KG-024 – Mama Hid in the Laundry! (Cookie series, Bite 2 of 10)
 - Date: 2027-01-01 (Friday) · Slot: short2 · Format: Mama comedy · Series: Will Mama Ever Finish This Cookie? · Bite: 2 · Hiding place: a laundry basket, laundry room · Found by: Krishi, hugging the pile · Troublemaker: Krishi, who helps too much · Structure: viewers share the secret while the hiding place grows · Ending: viewers know something the characters do not · Length: 25.6 s · Networks: Instagram, YouTube
 - Premise (the owner's playbook script): eyes between the socks, a hand, "Just one bite." Krishi piles a sock, a jumper and Papa's trousers on top: "I am helping!" Puppy smells the cookie. The pile hugs her back, Mama pops up with a sock on her head, CRUNCH. The basket next door sneezes: Papa. "Is there one for me?" Mama tiptoes off under the empty basket.
@@ -165,4 +177,4 @@ Newest first. Shorts are numbered KG-001 onwards; never reuse a number. Files li
 - Music: new original 'savanna' style (balafon riff, udu pot drum, shaker, whistle), 104 bpm
 - Hashtags: #Krishi #AnimalFactsForKids #ElephantFacts #PreschoolLearning #KidsCartoon
 
-Next number: KG-023.
+Next number: KG-027.

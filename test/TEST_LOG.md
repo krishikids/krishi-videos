@@ -2,6 +2,41 @@
 
 Newest first. From 25 December 2026: two shorts a day in two different, changing formats (24 December used two fixed series). Files are in `shorts/YYYY-MM-DD/`.
 
+## 2027-01-02 (KG-025, KG-026)
+
+New from today: the invitation to follow. The morning Reel has two versions, a clean one and one with an on-screen line for the last 2 seconds (`-ig`). Both captions have the follow line directly under the first sentence. First test day of seven.
+
+**YouTube choice: KG-013** (made 27 December). A free day, so the next video in the approved winners queue: KG-010 and KG-012 are live, and the first upload of KG-013 failed with a quota error. 1,457 Instagram views, 27.5% skipped.
+Reels with 1,000 or more Instagram views not yet on YouTube (2 January, early morning): KG-016 (2,474), KG-019 (2,336), KG-017 (2,059), KG-020 (1,550), KG-022 (1,425), all after the queue. KG-014 is in the approved queue for Monday with 806 views.
+
+### KG-025 – Krishi Logic – "You Cannot See Me!" – 25.6 s – Instagram
+Series: none · Bite: none · Troublemaker: a tower of dirty dishes, and Papa who borrows a toddler rule · Structure: a rule that spreads from the child to the grown-up · Ending: the trickster is tricked (Mama wins).
+Follow line: on screen "Krishi has more big ideas. Follow" (23.7-25.6 s, Instagram file only); caption "Follow for Krishi's next idea: a new family comedy every day."
+Sentence to send: "This is you when the dishes need washing."
+Premise: hands over your eyes make you invisible. It works for Krishi, for Gullu and for Puppy, so Papa tries it on the dirty dishes.
+Ideas considered:
+1. Hide and seek with hands over the eyes. CHOSEN: real toddler reasoning, and the grown-up turn belongs to parents.
+2. The fish is always wet, so Krishi brings it a towel. Funny, but a child could copy it. Dropped.
+3. Plasters on everything that is "hurt". One joke repeated. Kept for later.
+Openings considered:
+1. Krishi hiding in the middle of the room, Papa looking in a teapot. CHOSEN: the whole misunderstanding in one picture.
+2. Very close: two hands, a giggle and Papa's face. Used as the second scene.
+3. A strawberry flying by itself. Needs the rule first; used as the turn.
+
+### KG-026 – Mystery – "Who Ordered All This?" – 25.9 s – Instagram
+Series: none · Bite: none · Troublemaker: Puppy, with Mama's phone · Structure: a whodunit with two wrong suspects and a clue in every box · Ending: the troublemaker wins.
+Follow line: none on screen; caption "Follow us: there is a new family muddle here every day."
+Sentence to send: "This is you: I only ordered ONE thing."
+Premise: the hall fills with boxes, every box holds a bone, and Puppy is shopping with one paw. One small box is Papa's.
+Ideas considered:
+1. Boxes that nobody ordered. CHOSEN: a real question in every home with a phone, and a culprit who cannot speak.
+2. Something in the fridge is singing. Depends on sound, and close to the Cookie series.
+3. All the left shoes have gone. Small on a phone screen.
+Openings considered:
+1. A landslide of boxes with Papa inside and Krishi on top. CHOSEN: noise, movement and a question at once.
+2. Mama and Papa pointing at each other. Used as the second scene.
+3. One box that wiggles and squeaks. Smaller; used as the clue.
+
 ## 2027-01-01 (KG-023, KG-024)
 
 New from today: a written strategy framework before production (`KG-XXX-strategy.txt`).
